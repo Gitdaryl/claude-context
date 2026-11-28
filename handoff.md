@@ -1,5 +1,14 @@
+## Session: Nov 28 2026 ET
+**Environment:** Antigravity IDE
+**What was done:**
+- Edited the Holly + Lily Angel Tree takes (NAS, Holly Daryl Podcast/Angel Tree Holly Lily) into two vertical reels: V1 "Mom got caught shopping" (47s) and V2 "Not on TikTok" (43s)
+- Word captions, drop-off business card, Dec 4 and online-link callouts, end card, Suno Christmas beds, FB + IG captions, take log
 
-### Nov 28 afternoon (Ink Letter)
-- Built Yeti's two changes: heart notices that wait with a "Letters I sent" list, and the letterbox settings always asking for the control room PIN. Goodnight and nap notices kept.
-- Uploaded as preview 20261128-1649 (branch hearts-and-pin). NOT live; live is still 20261127-2328. Waiting for Yeti to test and say "live".
-- After live: film the tour additions in one pass.
+**What's live / deployed:**
+- Nothing posted. Finals in ~/AI-Holly/reels/2026-11-28-angel-tree-skits (linked in ~/Previews)
+
+**Next up:**
+- Yeti watches both, OKs the lit tree shot (Manitou Beach Village parade footage), posts before Fri Dec 4
+
+**Notes for other environments:**
+- Both videos say the link is in the caption: use "post copy.txt" in the reel folder
