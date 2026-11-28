@@ -1,14 +1,13 @@
-## Session: Nov 28 2026 ET
+## Session: Nov 28 2026 ET (follow-up)
 **Environment:** Antigravity IDE
 **What was done:**
-- Edited the Holly + Lily Angel Tree takes (NAS, Holly Daryl Podcast/Angel Tree Holly Lily) into two vertical reels: V1 "Mom got caught shopping" (47s) and V2 "Not on TikTok" (43s)
-- Word captions, drop-off business card, Dec 4 and online-link callouts, end card, Suno Christmas beds, FB + IG captions, take log
+- Angel Tree V1 rev 2: now cuts to Holly on camera before Lily's line. Yeti said everything else is perfect
 
 **What's live / deployed:**
-- Nothing posted. Finals in ~/AI-Holly/reels/2026-11-28-angel-tree-skits (linked in ~/Previews)
+- Nothing posted. Finals in ~/AI-Holly/reels/2026-11-28-angel-tree-skits (V1 rev 2 + V2); first V1 cut is in drafts
 
 **Next up:**
-- Yeti watches both, OKs the lit tree shot (Manitou Beach Village parade footage), posts before Fri Dec 4
+- Yeti OKs the lit tree shot (Manitou Beach Village parade footage) and posts before Fri Dec 4
 
 **Notes for other environments:**
-- Both videos say the link is in the caption: use "post copy.txt" in the reel folder
+- Captions with the sign-up link are in "post copy.txt" in the reel folder
