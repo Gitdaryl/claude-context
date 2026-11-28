@@ -1,13 +1,16 @@
-## Session: Nov 28 2026 ET (follow-up 3)
+## Session: Nov 28 2026, evening (ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Correction: the Angel Tree parade tree footage is Yeti's own, no OK needed
+- Ink Letter app: fixed a fault where looking at another letterbox from the control room changed which letterbox that device was. Added clear ways back, and a "press and hold" hint on the child's settings gear.
+- Local tests passed; the reported path was rerun on the new preview.
 
 **What's live / deployed:**
-- Nothing posted. Finals in ~/AI-Holly/reels/2026-11-28-angel-tree-skits (V1 rev 3 + V2)
+- Live app unchanged: build 20261127-2328 (it has the same fault).
+- Preview only: build 20261128-1826.
 
 **Next up:**
-- Yeti posts before Fri Dec 4
+- Yeti tests the preview, then says "live" to publish.
+- Then the film tour additions in one pass, music and sound effects.
 
 **Notes for other environments:**
-- Captions with the sign-up link are in "post copy.txt" in the reel folder
+- Nothing to act on.
