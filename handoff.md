@@ -1,16 +1,16 @@
-## Session: 2026-11-28 ET (late)
+
+## Session: Nov 28 2026 (late night, ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Ink Letter app: tested an update in place from older versions, then published
-- Tour script approved; built version 6 of the film with the new tour parts
+- Lake Access: section videos for the demo and name vote, sponsors, and calendar topics
+- Added video players inside the matching sections of the private options page
 
 **What's live / deployed:**
-- Ink Letter build 20261128-1922 (rollback 20261127-2328)
+- Nothing public. The options page is private.
 
 **Next up:**
-- Film v6 review
-- Real tablet test, then add the few lines that waited on it
-- Music and sound effects
+- Yeti reviews the videos and clears what may be shared
+- Pick the version for the four remaining section videos
 
 **Notes for other environments:**
-- Details are in the Notion task board and Session Brain
+- Treat all of these videos as drafts that are not cleared to send.
