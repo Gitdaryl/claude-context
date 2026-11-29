@@ -1,18 +1,15 @@
 ## Session: 2026-11-29 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Ink Letter family film: worked through the notes on v8 and built v9
-- Elf voices now only in the TV ad, on shots where mouths move, using sped-up grown-up takes that ring out
-- Added interface sounds for taps, motion and glowing buttons
-- Redrew the chapter 10 drawing to look like a little kid made it, and re-filmed both app shots
-- Built a short comparison of four elf voice speeds
+- Ink Letter family film: worked through the notes on v8 and built v9 (ad-only elf voices, interface sounds, kid-style drawing). Feedback on v9 was positive
+- Built v10: fixed a clay-shot glitch in chapter 1 and added a short optional line about putting Ink Letter on a phone
 
 **What's live / deployed:**
 - Nothing new deployed. The film is local only
 
 **Next up:**
-- Listen to v9, pick an elf speed, send notes by timestamp
-- Real tablet and phone test, then add the held tour lines
+- Look over v10
+- Real tablet and phone test (the new phone line has not been tried on a real phone), then add the remaining held tour lines
 
 **Notes for other environments:**
-- Nobody has listened to v9 yet; checks so far are measurements and frame checks
+- Checks so far are measurements, transcription and frame checks
