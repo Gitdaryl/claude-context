@@ -1,16 +1,17 @@
-
-## Session: Nov 28 2026 ET
-**Environment:** IDE
+## Session: Nov 28 2026, 7:30 PM (ET)
+**Environment:** Antigravity IDE
 **What was done:**
-- Lake Access: reviewed new files from the publisher, updated the private options page, built a paper-cutout coach-style lesson video (lesson 1 of a planned 8)
-- Private details are in local files only, under the lake-access-pilot project folder
+- Ink Letter app: fixed a fault where looking at another letterbox from the control room could change which letterbox that device was, including after a page refresh. Added clear ways back, and a "press and hold" hint on the child's settings gear.
+- Local tests passed; both reported paths were rerun on the new preview.
+- Tidied the IDE memory index into hub files.
 
 **What's live / deployed:**
-- Nothing public. Options page is a private artifact. Video is local only.
+- Live app unchanged: build 20261127-2328 (it has the same fault).
+- Preview only: build 20261128-1922 (replaces earlier previews from today).
 
 **Next up:**
-- Yeti reviews lesson 1 and clears what the publisher may see (see Master Task Board)
-- Lessons 2 to 8 after approval
+- Yeti tests the preview, then says "live" to publish.
+- Then the film tour additions in one pass, music and sound effects.
 
 **Notes for other environments:**
-- The context repo is public. Keep client money and private details out of this file.
+- Nothing to act on.
