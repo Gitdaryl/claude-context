@@ -1,17 +1,17 @@
-## Session: Nov 28 2026, 7:30 PM (ET)
+
+## Session: Nov 28 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Ink Letter app: fixed a fault where looking at another letterbox from the control room could change which letterbox that device was, including after a page refresh. Added clear ways back, and a "press and hold" hint on the child's settings gear.
-- Local tests passed; both reported paths were rerun on the new preview.
-- Tidied the IDE memory index into hub files.
+- Joe Profit website voice agent: added a rule so it addresses people by name; family terms only for his own relatives who identify themselves. Saved as a draft and checked with typed practice calls.
+- Added the same rule to the unused Oct 31 prompt file so using it later does not undo the change.
 
 **What's live / deployed:**
-- Live app unchanged: build 20261127-2328 (it has the same fault).
-- Preview only: build 20261128-1922 (replaces earlier previews from today).
+- Nothing new. The draft is not published.
 
 **Next up:**
-- Yeti tests the preview, then says "live" to publish.
-- Then the film tour additions in one pass, music and sound effects.
+- Publish the draft when Yeti says so, then confirm it on the live agent.
+- Decide whether a shared last name alone should be treated as family.
+- Oct 31 follow-up and order-handling prompt section is still not on the agent.
 
 **Notes for other environments:**
-- Nothing to act on.
+- Do not save this agent in the ElevenLabs editor before the draft is published; it would replace the draft.
