@@ -1,17 +1,15 @@
-
-## Session: Nov 28 2026 (late, ET)
+## Session: 2026-11-28 ET (late)
 **Environment:** Antigravity IDE
 **What was done:**
-- Lake Access lesson 1 v2 (adds a worked sponsor-spot example, artwork on two plain sections)
-- New lesson video on how the business would be run (one path, one form, one shared list, AI drafts and a person decides)
-- Options page updated with the sponsor example
+- Ink Letter app: tested an update in place from older versions, then published
+- Wrote version 1 of the video tour script changes
 
 **What's live / deployed:**
-- Nothing public. Videos are local review links; options page is private.
+- Ink Letter build 20261128-1922 (rollback 20261127-2328)
 
 **Next up:**
-- Yeti reviews both videos
-- Decide the cut style for the remaining section explainers
+- Tour script awaiting approval (no new voice or video yet)
+- Real tablet test
 
 **Notes for other environments:**
-- There is no CRM for this project; the proposal is to start with a shared sheet by hand.
+- Details are in the Notion task board and Session Brain
