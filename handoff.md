@@ -1,18 +1,16 @@
-## Session: Nov 29 2026 (ET)
+
+## Session: 2026-11-29 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Ink Letter family film: trimmed the one quiet gap the review found (v7, voice-only master).
-- Added the first music and sound effects pass (v8, 10:31). App sounds are produced from the app's own sound code and placed only where the app plays them.
-- New pipeline tools in the project: tools/sound.py, tools/app_sounds.js; mix.py lays the bed under the voice. Cue times in audio/sound/cue-list.txt.
-- Lesson: checking that quiet spots are quiet does not prove sounds exist. Read the app code for every tap shown on screen.
+- Family browser game (Monster Lighthouse, ~/Dakota-Game): added a "caught" transition (monster face zooms in with thunder and rain, raindrops wash it away to reveal the respawn point)
+- Added Maze dead-end props and ~70 wall/floor decorations (banners, shields, sconces, ivy, signs, windows, shelves, graffiti, mushrooms, puddles); map checker now flags decor on missing or low walls
+- Test scripts moved into the project (tools/tests) so they survive scratchpad wipes; verified in Chromium and Firefox
 
 **What's live / deployed:**
-- Nothing new deployed. Film files are local only.
+- Nothing deployed; runs locally via play.command
 
 **Next up:**
-- Yeti listens to v8 and sends notes by timestamp (nobody has heard it yet).
-- Real tablet and phone test, then the held tour lines and a rebuild of the sound layer.
-- Decide on the end song.
+- Waiting on the next round of playtest notes
 
 **Notes for other environments:**
-- Task board and Session Brain rows for the film are updated.
+- None
