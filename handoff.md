@@ -1,15 +1,16 @@
-
-## Session: Nov 30 2026 ET
+## Session: 2026-11-30 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Traced a nearly full Google Workspace storage pool; owned Drive files were a small part, cause traced to Google Photos
-- Checked one phone video against the NAS backup: identical copy found
+- Tested swapping a person in a short reference video for the YetiGroove Yeti character
+- Made one photoreal still from a real frame, then ran two video-edit routes (Higgsfield Genjutsu and Seedance 2.5) on the same clip
+- Both worked on the first take; fixed a small speed drift and restored the source audio
+- Saved the recipe to IDE memory
 
 **What's live / deployed:**
-- Nothing deployed, nothing deleted
+- Nothing posted or deployed. Local previews only.
 
 **Next up:**
-- Turn off Google Photos auto backup, confirm the NAS photo backup is current, then purge
+- Yeti to watch the side-by-side and pick a version, or ask for a retake aimed at more realism
 
 **Notes for other environments:**
-- Do not delete from Google Photos until the copy is verified
+- The source footage belongs to another creator, so this is a private test. A postable version needs permission or our own filmed footage.
