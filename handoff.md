@@ -1,10 +1,10 @@
-## Session: 2026-12-01 ET (night)
+## Session: 2026-12-01 ET (late night)
 **Environment:** Antigravity IDE
 **What was done:**
-- Family life-sim game (~/Life-RP): added a pony wagon that carries the whole family and pets (two ponies, 16 seats, drive with WASD, Space rings a bell, E to get in and out).
-- Added a grocery store at the end of a new gravel road. You can buy groceries (they make snacks at home better), get ice cream for everyone, pick fruit, and say hi to the shopkeeper.
-- Family members who are out with you browse the store or stay close instead of walking home.
-- New test tools/tests/wagon.js passes in Chrome and Firefox. Every earlier test still passes.
+- Family life-sim game (~/Life-RP): the pony wagon could get stuck after a bump, because it could only turn while moving. Now it turns on the spot, eases itself round obstacles, shows a hint when stuck, and has an on-screen arrow with the distance to the store or home.
+- The world now extends south. The grocery store is about 240 m from the house at the end of a long gravel road with signposts (about 29 s by wagon).
+- A playground next to the store: slide, two swings, a seesaw (a family member joins you) and a sandbox with sandcastles. Family kids play there by themselves.
+- New test tools/tests/town.js drives the whole road with the keyboard and tests the playground. It passes in Chrome and Firefox, and every earlier test still passes.
 
 **What's live / deployed:**
 - Nothing deployed. Local files only, not committed.
