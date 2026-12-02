@@ -1,10 +1,10 @@
-## Session: 2026-12-01 ET (evening)
+## Session: 2026-12-01 ET (night)
 **Environment:** Antigravity IDE
 **What was done:**
-- Family life-sim game (~/Life-RP): added a flower garden and a vegetable garden (plant, water, grow, pick), and a farm with a barn, a chicken coop and 11 animals (5 sheep, cow, pig, pony, 3 hens). You can pet, feed and shear the sheep, and collect eggs. Family members help out.
-- Family size limit raised from 10 to 100. It stays smooth at 100 in Chrome and Firefox (new test tools/tests/crowd.js).
-- "Stuck on loading" fix: the game server now tells the browser not to keep old copies (tools/serve.py, used by play.command), and the game files got new addresses so old copies can't be reused.
-- Tests: tools/tests/farm.js passes in Chrome and Firefox; features, carry, boys and family coverage still pass.
+- Family life-sim game (~/Life-RP): added a pony wagon that carries the whole family and pets (two ponies, 16 seats, drive with WASD, Space rings a bell, E to get in and out).
+- Added a grocery store at the end of a new gravel road. You can buy groceries (they make snacks at home better), get ice cream for everyone, pick fruit, and say hi to the shopkeeper.
+- Family members who are out with you browse the store or stay close instead of walking home.
+- New test tools/tests/wagon.js passes in Chrome and Firefox. Every earlier test still passes.
 
 **What's live / deployed:**
 - Nothing deployed. Local files only, not committed.
@@ -13,4 +13,4 @@
 - More playtest notes; browser vs Roblox decision (on the task board as Waiting).
 
 **Notes for other environments:**
-- If the game ever sticks on "Loading..." again, press Cmd+Shift+R once.
+- If the game ever sticks on "Loading...", press Cmd+Shift+R once.
