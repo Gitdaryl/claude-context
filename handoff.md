@@ -1,9 +1,10 @@
-## Session: 2026-12-01 ET (later)
+## Session: 2026-12-01 ET (evening)
 **Environment:** Antigravity IDE
 **What was done:**
-- Family life-sim game (~/Life-RP): boy/girl added. The game had no idea of it, so every new family member came out girl-styled even with a boy name.
-- Girl/Boy choice when adding family, boy outfits (three new short hairstyles, no dresses or bows), and a Look button on each family row to restyle anyone.
-- New test tools/tests/boys.js. It passes in Chrome and Firefox, and the earlier feature and carry tests still pass.
+- Family life-sim game (~/Life-RP): added a flower garden and a vegetable garden (plant, water, grow, pick), and a farm with a barn, a chicken coop and 11 animals (5 sheep, cow, pig, pony, 3 hens). You can pet, feed and shear the sheep, and collect eggs. Family members help out.
+- Family size limit raised from 10 to 100. It stays smooth at 100 in Chrome and Firefox (new test tools/tests/crowd.js).
+- "Stuck on loading" fix: the game server now tells the browser not to keep old copies (tools/serve.py, used by play.command), and the game files got new addresses so old copies can't be reused.
+- Tests: tools/tests/farm.js passes in Chrome and Firefox; features, carry, boys and family coverage still pass.
 
 **What's live / deployed:**
 - Nothing deployed. Local files only, not committed.
@@ -12,4 +13,4 @@
 - More playtest notes; browser vs Roblox decision (on the task board as Waiting).
 
 **Notes for other environments:**
-- Family members made before today load as girls; Look > Boy fixes them.
+- If the game ever sticks on "Loading..." again, press Cmd+Shift+R once.
