@@ -1,16 +1,15 @@
-
-## Session: 2026-12-03 ET (round 2)
+## Session: 2026-12-03 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Heritage Village (private 1800s village browser game, ~/Heritage-Village): fixed buildings sitting on roads and a station across the rail (solver now uses the drawn curves and real footprints; village 41% bigger); cars no longer sink into roads; village guide (press G) with directory, on-screen arrow, ground trail, minimap route; wind removed and proximity sounds added (subagent); road network joined; saved games validated.
-- Answered a question on how detailed three.js textures can get (no work done).
-- New tests: layoutcheck (measures drawn geometry), guide (real key-press walk), ambient (analyser levels).
+- Built a small family games site: one home page with picture cards linking three browser games, generated from a games list so more can be added.
+- The game folders themselves were not edited; the site holds copies made by a build script.
 
 **What's live / deployed:**
-- Local only (localhost:8767). Nothing pushed.
+- The family games site is online, marked noindex. All three games verified playing on the live address in two browsers.
 
 **Next up:**
-- Playtest by ear (no one has heard any audio yet); decide carousel double music layer; refresh stale events.js test; optional texture pass.
+- After changing any game, run the deploy script in the games project folder or the online copy stays old.
+- Yeti to confirm the site address before saves build up (changing it resets saves).
 
 **Notes for other environments:**
-- None.
+- Address, folder and how to add a game are in the Session Brain row for this date and on the Master Task Board.
