@@ -1,15 +1,16 @@
 ## Session: 2026-12-03 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Built a small family games site: one home page with picture cards linking three browser games, generated from a games list so more can be added.
-- The game folders themselves were not edited; the site holds copies made by a build script.
+- Family browser game (~/Life-RP): added a daycare in the town on the road before the school, with cribs, a ball pit, a rocking horse, a block tower, snacks, story time and a carer character.
+- Babies are carried there at 7 by a family member and fetched after 11 by the kids coming home from school. Every step is re-planned, so a reload or switching characters never strands a baby.
+- New tests daycare.js and daycare2.js. The full muted regression passes in Chrome and Firefox (30 runs, no errors), at 60 fps.
 
 **What's live / deployed:**
-- The family games site is online, marked noindex. All three games verified playing on the live address in two browsers.
+- Local only. The online copy of the games site was NOT updated: the deploy hit a permission prompt.
 
 **Next up:**
-- After changing any game, run the deploy script in the games project folder or the online copy stays old.
-- Yeti to confirm the site address before saves build up (changing it resets saves).
+- Run ~/Projects/dakota-games/deploy.sh, then its check.js against the live address (a Today row is on the Master Task Board).
+- More playtest notes; the browser vs Roblox decision is still open.
 
 **Notes for other environments:**
-- Address, folder and how to add a game are in the Session Brain row for this date and on the Master Task Board.
+- Nothing to do in Cowork or Mobile. The Session Brain row for the game was updated with round 10.
