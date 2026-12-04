@@ -1,16 +1,15 @@
-## Session: 2026-12-03 ET
+## Session: 2026-12-04 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Family browser game (~/Life-RP): added a daycare in the town on the road before the school, with cribs, a ball pit, a rocking horse, a block tower, snacks, story time and a carer character.
-- Babies are carried there at 7 by a family member and fetched after 11 by the kids coming home from school. Every step is re-planned, so a reload or switching characters never strands a baby.
-- New tests daycare.js and daycare2.js. The full muted regression passes in Chrome and Firefox (30 runs, no errors), at 60 fps.
+- Office app (roofing client): the inbound lead-email reader now understands a second directory-site email format. Tested against real samples in three delivery shapes.
+- Master Task Board: two rows filed (one Today for Yeti, one Backlog).
 
 **What's live / deployed:**
-- Local only. The online copy of the games site was NOT updated: the deploy hit a permission prompt.
+- Office app, health endpoint reports the new version.
 
 **Next up:**
-- Run ~/Projects/dakota-games/deploy.sh, then its check.js against the live address (a Today row is on the Master Task Board).
-- More playtest notes; the browser vs Roblox decision is still open.
+- Yeti: one Gmail filter change (exact text is in the Today board row). The code change has no effect until it is done.
+- The next real inbound lead of that kind is the first live proof.
 
 **Notes for other environments:**
-- Nothing to do in Cowork or Mobile. The Session Brain row for the game was updated with round 10.
+- Detail is in the Session Brain row for Dec 4 and in IDE memory, not here.
