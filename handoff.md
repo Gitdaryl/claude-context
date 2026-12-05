@@ -1,14 +1,15 @@
-## Session: 2026-12-04 ET (late evening)
+## Session: 2026-12-04 ET (late evening, follow-up)
 **Environment:** Antigravity IDE
 **What was done:**
-- Explained a print distributor's file-validation warnings on a client memoir interior (embedded color profiles, oversized images, one low-res photo)
-- Built print-ready color (CMYK, ink capped at 240%) and black-and-white interiors from the newest layout version, replaced the low-res photo with a sharper copy found on disk, kept text as pure black ink, and verified page count, fonts, resolution, ink and text against the original
+- Put the print-ready memoir interiors ON HOLD: the ISBN printed on the copyright page belongs to the client's older title, and the layout source file has since been turned into an audiobook version
+- Confirmed the newest print layout is the right base, and found real formatting inconsistencies (chapter subtitles, epigraphs, captions, stray fonts)
 
 **What's live / deployed:**
-- Nothing sent or published; files are local in the client's book folder (README inside)
+- Nothing sent
 
 **Next up:**
-- Yeti: upload the matching file to Drive, send the client the link, confirm color vs B&W interior and which layout version to use
+- Ask the client what the new print distribution setup is for and which ISBN it uses, before sending anything
+- If agreed: formatting-only consistency pass, same file to both print channels
 
 **Notes for other environments:**
-- The task is on the Master Task Board as Today with exact steps
+- Task board row updated to Waiting with the exact questions
