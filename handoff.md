@@ -1,16 +1,23 @@
-## Session: 2026-12-05 ~9:35 PM ET
+## Session: 2026-12-05 ~9:50 PM ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Christmas in the Village recap reel, round 8. This is the final version; Yeti said "I love it".
-- Holli's shop is confirmed as Lake Roots Salon, and the Marina line is confirmed as "store".
-- Fixed Pam's closing words "get more", which were silent. The cut ended inside "get" and the fade swallowed the rest, while the caption still showed the words. The line now ends right after "more", and those words are lifted 4 dB because she trails off.
-- The final runtime is 2:59.4.
+- Posted the Christmas in the Village recap reel (2:59) to Manitou Beach Life on Facebook and Instagram, at Yeti's request.
+- Captions open with "It rained. Nobody cared."
+- On Instagram, Alivia and six business accounts are @mentioned. Each business handle was checked before tagging: Devils Lake View Living, Blackbird Cafe, Faust House, Devils Lake Water Sports, Gypsy Blue Vineyards and Adrian College. Businesses with no Instagram found are named in plain text.
+- Instagram collab invites went to Alivia and Devils Lake View Living.
+- The Facebook caption names every business, and links to the Manitou Beach events page with UTM tags.
 
 **What's live / deployed:**
-- Nothing posted. The final file is in ~/Previews and on the NAS. Older cuts are kept there as OLD v1 to v4.
+- FB Reel: https://www.facebook.com/reel/1829541678329115/ (full length, public, copyright check clear)
+- IG Reel: https://www.instagram.com/reel/Dglz__9zJrP/
+- A public link-preview check sees both posts, with the earlier Nov 6 reel as a control.
 
 **Next up:**
-- Yeti posts the reel himself. Once it's posted, he can choose whether to delete the OLD versions on the NAS.
+- Watch for the two collab invites to be accepted.
+- Optional: let the businesses with no Instagram know about the reel so they can share it.
+- Yeti decides whether to delete the four older drafts on the NAS.
 
 **Notes for other environments:**
-- Editing lesson: a caption can show words that the audio cut removed. Re-transcribe each line from the final mix and check that its last word is actually there.
+- The Facebook Reels API accepted a 2:59 video, so long recaps can be posted as Reels.
+- Instagram's business lookup can confirm handles before tagging. Personal accounts can't be looked up that way.
+- The @manitoubeachlife Instagram display name reads "Daryl Young".
