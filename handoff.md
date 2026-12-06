@@ -1,15 +1,16 @@
-## Session: 2026-12-05 ~10 PM ET
+## Session: 2026-12-05 evening ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Christmas in the Village reel, after posting: Yeti asked to tag the two local charities, the Devils Lake & Round Lake Men's Club and the Land & Lake Ladies Club.
-- Neither club has an Instagram account. On Facebook, the Men's Club is a profile the API can't read, and the Ladies Club is a group.
-- The Facebook reel caption was edited through the API to thank both clubs by name. The public preview shows the new line.
+- Client book print file: the client supplied the correct ISBN for the distributor edition. Updated the copyright page in the PDF/X-1a interior (color and B&W), fixed a name typo on the same page, rebuilt, re-ran all print checks (only the one page changed).
+- Drafted the hand-off email (not sent) with a change note for the client.
+- Added backlog items for the other edition's copyright page and a cover/trim check.
 
 **What's live / deployed:**
-- FB reel caption updated: https://www.facebook.com/reel/1829541678329115/
+- Nothing deployed or sent. Files are local in the client's archive folder.
 
 **Next up:**
-- Yeti pastes the same thank-you line into the Instagram caption in the app. The Instagram API can't edit captions, and its comments are refused for lack of permission. The exact text is on the board row.
+- Yeti uploads the print file to Drive, pastes the link into the Gmail draft, sends.
 
 **Notes for other environments:**
-- Facebook reel captions can be edited after posting through the API. Instagram fixes have to be made by hand in the app.
+- Pages-exported PDFs embed font subsets: an edit can need glyphs the subset lacks; use another font object already on the page.
+- The PDF/X-1a build script is zsh; running it with bash silently drops flags and gs fails at the end with "Permission denied".
