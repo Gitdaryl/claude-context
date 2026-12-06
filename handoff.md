@@ -1,16 +1,19 @@
-## Session: 2026-12-05 evening ET
+## Session: 2026-12-05 ~9 PM ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Never Broken Trailer 3: the shot 38 hand insert was rebuilt from flat ground (no digging). The palm push-up is the pick and the fist take is the alt. Shot 40 was trimmed to 1 s, which removes a bad tackle at zero cost.
-- Story continuity from the book: only young Joe wears work boots, and teammates wear canvas sneakers. The rule is in the action-shot-recipe skill.
-- Research: Blender MCP options (official Blender Lab, blenderwright, mcp-for-blender), Blender-to-AI-video tutorials, and motion-transfer limits. No tool has a published tackle or pile-up test.
+- Christmas in the Village recap reel, round 6 of Yeti's notes, re-rendered at 2:58.8 (was 2:56).
+- Business intros so the shops get credit: Holli's salon line plus a name tag, the Absolutely Nutz question and answer plus a tag (spelling read off the trailer), Darlene naming Blackbird Cafe before the pickle pizza, and Alivia introducing Pam at Faust House plus a tag. Angie keeps her Ang & Co tag.
+- Trims: a stray "O" after "That is awesome", Yeti's background aside after the Sterling line, the pause in "Lakes Preservation League", the laugh after "pickled pizza", and a stray "that" after Angie.
+- Snow section: stays on Alivia for Yeti's Team Snow cheer, and "Sorry, Yeti!" is now a two-shot.
+- Captions re-timed by forced alignment (wav2vec2, local venv), replacing whisper timestamps that ran up to 1 s late. Also removed a caption phrase that was never spoken.
+- To stay under 3:00, dropped the candy bet line (Claude's own addition) and Darlene's Ang & Co line, and shaved the title and end card.
 
 **What's live / deployed:**
-- Nothing deployed. Review reels are in ~/Previews (shot 38 v19 takes, UP section v3).
+- Nothing posted. The new file is linked in ~/Previews and on the NAS. Previous cuts are kept there as OLD v1 and OLD v2.
 
 **Next up:**
-- Waiting on Yeti: the shot 38 pick, OK for a motion-source test on shot 26 (head-on hit), and which Blender MCP to install, if any.
-- Redo the era A 39/40 frames with sneakers on every player except #23.
+- Yeti confirms Holli's shop name on the tag. It is a best guess, because no sign shows in the footage.
+- Yeti watches and posts the reel himself.
 
 **Notes for other environments:**
-- Three Master Task Board rows were filed for the items above (Waiting / Backlog).
+- New reusable tool: forced-alignment caption timing. The venv is at ~/Projects/.venvs/align and the helper is in the christmas-village-2026 project, build/fa_align.py.
