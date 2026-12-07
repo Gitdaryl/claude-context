@@ -1,18 +1,17 @@
-## Session: Dec 7 2026 ET
+## Session: Dec 7 2026, afternoon ET (follow-up)
 **Environment:** Antigravity IDE
 **What was done:**
-- OnPoint Office: built a Snow estimates tab (home or business; plow price with salt as an option; plow only, salt only and both together, by the visit or by the season)
-- Estimates list (not sent, sent, yes, no), a customer page to share, text, email or print, and a one-tap setup of the customer, lot and billing prices when they say yes
-- Works with no signal on a wifi-only iPad (the estimate being typed stays on the device)
-- New database table plus a snow price book (one migration), unit, permission and browser tests in two engines
+- OnPoint Office Snow estimates tab: each estimate can now be good for 30, 60 or 90 days (Yeti's ask: warm December, people may not see snow for weeks)
+- Customer page writes the end date out; the list shows "Good until" or "Ran out" for estimates still waiting on an answer
+- Last pick is remembered on that iPad; changing the work, prices or days re-dates an estimate, fixing contact details keeps the date
+- Tests: unit suite passes (one unrelated older failure), browser flow passes in Chromium and WebKit
 
 **What's live / deployed:**
-- Nothing yet. Branch snow-quote in the onpoint-office repo, uncommitted. Live database dry run shows only the one new migration.
+- Nothing. Still on branch snow-quote, uncommitted. No new migration needed for this change.
 
 **Next up:**
-- Yeti gives the go to ship (commit, database push, push main, verify)
-- Ask Devon in person to confirm the defaults and give his usual home prices
-- Try Share, Email and Text on Devon's real iPad
+- Yeti says ship: commit, db push first, push main, verify
+- Ask Devon in person which day count he wants as the starting pick (board row updated)
 
 **Notes for other environments:**
-- Task board rows filed: ship the Snow estimates tab (Today) and ask Devon for defaults (Backlog)
+- Board rows "ship the Snow estimates tab" and "Ask Devon in person" have the details
