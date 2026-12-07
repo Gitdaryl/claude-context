@@ -1,16 +1,18 @@
-## Session: Dec 6 2026 ET (late, go-live)
+## Session: 2026-12-06 evening ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Holly desk Reels pilot pushed to the live site after Yeti's go. Checked from outside: the new route refuses anyone not signed in, site and desk load, live reels storage empty.
-- The Reels tab is hidden on every device that has not opened the desk's Reels link, so Holly sees no change.
+- Reviewed a reference-trailer study from another session against the current trailer build. Moved the proposed "team rallies round him" beat so it no longer breaks the turning-point sequence, and redrew the structure chart.
+- Fixed stale shot statuses in the trailer script.
+- First Genjutsu (Higgsfield replace_object) job: fixed a continuity error in an approved clip (wrong footwear on background players) without re-rolling the motion. The tool swapped every instance, including the hero's, so the hero's feet were composited back from the source with a moving feathered mask in ffmpeg.
+- Rebuilt the slow-motion shot and the section reel from the fixed clip.
 
 **What's live / deployed:**
-- Reels pilot on Holly's live site, tab hidden. Nothing sent to Holly.
+- Nothing pushed or published. Review files are in ~/Previews dated 2026-12-06.
 
 **Next up:**
-- Yeti's phone test (desk Reels link, admin key sign-in), then delete his test job.
-- Schedule the Mac pull so a real upload texts Yeti; raw-take cleanup after delivery.
-- When Yeti tells Holly, show her the tab.
+- Yeti: verdict on the structure proposal (rally placement, button line, card move, mother slow motion).
+- Yeti: choose a source for a Genjutsu motion test (self-shot, paid stock, or public-domain newsreel).
+- Shot 42 remake (light and direction mismatch) still waits on his OK.
 
 **Notes for other environments:**
-- On Holly's desk, never tap "Text me a login link" while testing: it texts Holly. Use "Have a link or a key?" with the admin key.
+- Genjutsu gotchas: it ignores "except this person", so swap everything and composite the exception back. Never submit it from a cost-quote ref; the ref dropped the model.
