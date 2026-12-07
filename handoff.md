@@ -1,14 +1,16 @@
-## Session: Dec 6 2026 ET (late)
+## Session: Dec 6 2026 ET (late, go-live)
 **Environment:** Antigravity IDE
 **What was done:**
-- Reels pilot storage keys saved on the Mac (live and test), checked without printing them.
-- Real-storage test of the Holly Reels pilot passed 12 of 12 on the test storage: large video upload, pull to the Mac, deliver, playback, fix, approve; test files deleted after.
+- Holly desk Reels pilot pushed to the live site after Yeti's go. Checked from outside: the new route refuses anyone not signed in, site and desk load, live reels storage empty.
+- The Reels tab is hidden on every device that has not opened the desk's Reels link, so Holly sees no change.
 
 **What's live / deployed:**
-- Preview build only. The live site push was blocked by the permission check and waits on Yeti's explicit go. Nothing sent to Holly.
+- Reels pilot on Holly's live site, tab hidden. Nothing sent to Holly.
 
 **Next up:**
-- Yeti says "push to live", then the push (tab stays hidden), Yeti's phone test, scheduled pull on the Mac.
+- Yeti's phone test (desk Reels link, admin key sign-in), then delete his test job.
+- Schedule the Mac pull so a real upload texts Yeti; raw-take cleanup after delivery.
+- When Yeti tells Holly, show her the tab.
 
 **Notes for other environments:**
-- On Holly's desk, sign in with "Have a link or a key?" and the admin key. Never "Text me a login link" (texts Holly).
+- On Holly's desk, never tap "Text me a login link" while testing: it texts Holly. Use "Have a link or a key?" with the admin key.
