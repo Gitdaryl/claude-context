@@ -1,19 +1,19 @@
-## Session: Dec 7 2026 (afternoon ET)
+
+## Session: 2026-12-07 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Client office app: built the repair estimate the client asked for, on a branch. Not committed or pushed.
-  - A repair estimate opens with blank lines.
-  - The estimate notes that repairs carry no warranty and can mostly come off a later full replacement.
-  - The repair agreement drops the labor warranty.
-- Fixed the update banner text, which was over its test's length limit.
-- Discussed a sized storm tarp price and a tarp credit toward a later roof. Idea only.
+- Built a measured Blender model of an existing client site for a previz job (photogrammetry camera solve from drone stills, scripted Blender build, matched cameras, six render passes per camera)
+- Verified it against the photos, including a hold-out photo; fixed three errors the hold-out caught
+- Board: one row closed (existing-site model), one filed (vision pass on that base); Session Brain row added
 
 **What's live / deployed:**
-- Nothing new. The repair branch waits on a ship decision. It needs no database change.
+- Nothing deployed. Local project only: ~/Projects/dlyc-previz (README.md has everything)
+- Review sheets linked in ~/Previews, dated 2026-12-07
 
 **Next up:**
-- Ship the repair branch when approved.
-- In-person questions for the owners are on the task board.
+- Vision pass on the Blender base (waits on the client's design pick)
+- Optional: tie the remaining photo sets into the frame; shoot the two missing ground angles
 
 **Notes for other environments:**
-- Details are on the task board.
+- Drone stills carry EXIF DigitalZoomRatio; group frames by zoom before any photogrammetry solve
+- In headless Blender 5.2 the view-transform list cannot be read up front; set it with try/except, and use Raw for data passes
