@@ -1,17 +1,17 @@
-## Session: Dec 7 2026, afternoon ET (follow-up)
+## Session: Dec 7 2026, afternoon ET (follow-up + ship)
 **Environment:** Antigravity IDE
 **What was done:**
-- OnPoint Office Snow estimates tab: each estimate can now be good for 30, 60 or 90 days (Yeti's ask: warm December, people may not see snow for weeks)
-- Customer page writes the end date out; the list shows "Good until" or "Ran out" for estimates still waiting on an answer
-- Last pick is remembered on that iPad; changing the work, prices or days re-dates an estimate, fixing contact details keeps the date
-- Tests: unit suite passes (one unrelated older failure), browser flow passes in Chromium and WebKit
+- OnPoint Office Snow estimates tab: each estimate can be good for 30, 60 or 90 days (warm December), end date written on the customer page, list flags "Good until" / "Ran out"
+- Shipped the whole Snow estimates tab on Yeti's go: database change applied first, then code pushed to main
+- Verified live: site reports the new version, the new table refuses anyone not signed in
 
 **What's live / deployed:**
-- Nothing. Still on branch snow-quote, uncommitted. No new migration needed for this change.
+- OnPoint Office Snow estimates tab (commit d65ef33), plus its database table
 
 **Next up:**
-- Yeti says ship: commit, db push first, push main, verify
-- Ask Devon in person which day count he wants as the starting pick (board row updated)
+- Try Share, Email it and Text it on Devon's real iPad (board row in Today, steps in Notes)
+- Ask Devon in person which day count he wants as the starting pick, plus his usual home prices
+- The Oak Harbor snow quote can now be made and sent from the tab
 
 **Notes for other environments:**
-- Board rows "ship the Snow estimates tab" and "Ask Devon in person" have the details
+- Board rows updated: ship row Done, iPad test row added, Oak Harbor row notes it is live
