@@ -1,17 +1,20 @@
-## Session: Dec 6 2026 ET
+## Session: Dec 6 2026 ET (evening)
 **Environment:** Antigravity IDE
 **What was done:**
-- Reels Factory idea (clients upload takes + a short brief, we cut, add music and HyperFrames overlays, deliver) filed on the Master Task Board, now In Progress.
-- Pilot for Holly's desk built locally: Reels tab, browser-to-storage upload with progress and retry, 3-question brief, Looks good / Needs a fix, versions; Mac scripts to pull jobs and deliver finished reels.
-- Tested: unit checks plus a phone-sized browser run in Chromium and WebKit with a large .mov against a local storage stand-in, all passing. Real storage not run yet.
+- Reels pilot for Holly's desk: private storage created (holly-reels for the live site, holly-reels-test for previews and tests), connected to the Holly project as REELS_READ_WRITE_TOKEN; the site's existing storage key untouched.
+- Branch reels-pilot committed and pushed; preview build ready and the new route refuses anyone not signed in.
+- Reels tab hidden unless a device opens /admin?tab=reels once, because Holly has not been told yet.
+- Browser test now 23/23 in Chromium and WebKit. Real-storage test written, waiting on the keys.
 
 **What's live / deployed:**
-- Nothing. Branch reels-pilot in ~/Projects/holly-desk-reels, not committed, not pushed.
+- Preview build only. Nothing on the live site yet. Nothing sent to Holly.
 
 **Next up:**
-- Yeti: OK to create a private storage store for reels on the Holly project, then the real-storage test, a phone test, push, and Production.
-- Yeti's calls: pilot free or paid, who uploads (Holly or her intern).
-- Later: delete raw takes after delivery; a self-serve shelf on the YetiGroove site is parked.
+- Yeti runs: zsh ~/Clients/holly-griewahn/reels/get-keys.sh
+- Then the real-storage test, merge to main (tab stays hidden), Yeti's phone test, scheduled pull on the Mac.
+- Pilot is free. Uploader may be Holly or her intern.
+- Later: delete raw takes after delivery.
 
 **Notes for other environments:**
-- Details in memory file reels-factory-idea.md and the board row "Reels Factory".
+- Never tap "Text me a login link" on Holly's desk while testing: it texts Holly. Use "Have a link or a key?" with the admin key.
+- Details: memory reels-factory-idea.md, board row "Reels Factory".
