@@ -1,17 +1,19 @@
 ## Session: Dec 7 2026 (afternoon ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- OnPoint Office: talked through a roof repair estimate and an emergency tarp that counts toward a later repair or roof. Not built.
-- Found that both already exist in the app as job types, each with its own agreement. What's missing is fast pricing, plus a credit link from the tarp job to the later job.
-- Recommendation: call the tarp money a credit, never a deposit. The roof is a separate contract with its own 3-day cancel right.
-- Filed 2 Backlog rows on the task board. Added the questions to the existing ask-in-person row.
+- Client office app: built the repair estimate the client asked for, on a branch. Not committed or pushed.
+  - A repair estimate opens with blank lines.
+  - The estimate notes that repairs carry no warranty and can mostly come off a later full replacement.
+  - The repair agreement drops the labor warranty.
+- Fixed the update banner text, which was over its test's length limit.
+- Discussed a sized storm tarp price and a tarp credit toward a later roof. Idea only.
 
 **What's live / deployed:**
-- Nothing new this turn. The Snow estimates tab is still live from earlier today.
+- Nothing new. The repair branch waits on a ship decision. It needs no database change.
 
 **Next up:**
-- Ask in person: what slows down repair estimates today, the common repairs and their prices, what the tarp sizes mean, the price for each size, how long the credit lasts, and whether insurance-paid tarps get the credit.
-- The wording of the tarp credit goes to the attorney before anything is built.
+- Ship the repair branch when approved.
+- In-person questions for the owners are on the task board.
 
 **Notes for other environments:**
-- No code changes. Board rows hold the details.
+- Details are on the task board.
