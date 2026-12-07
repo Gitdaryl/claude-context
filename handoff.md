@@ -1,19 +1,18 @@
-
 ## Session: 2026-12-07 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Built a measured Blender model of an existing client site for a previz job (photogrammetry camera solve from drone stills, scripted Blender build, matched cameras, six render passes per camera)
-- Verified it against the photos, including a hold-out photo; fixed three errors the hold-out caught
-- Board: one row closed (existing-site model), one filed (vision pass on that base); Session Brain row added
+- Built the Holly Jolly Christmas reel from Yeti's brief and his own a cappella recording: door kicked in, Yeti leaps in singing, hauls Holly in from frame left, throws her over his head out the door, off-screen "YETI!!", finishes the song.
+- First cut (three camera angles) got notes: one scene only, pull from frame left, overhead throw, and four flaws (wrong hand on the mitten, character floating, yard changing, room color changing).
+- Rebuilt as one locked-off 12.3 s shot. Every plate comes from one corrected key frame; motion clips are pinned at both ends to those plates; the ending is exact lip sync; storm and exposure leveling are done in a small numpy compositor.
+- Wrote reusable build scripts (sound mix with per-layer level table; one-shot picture build with blended joins).
 
 **What's live / deployed:**
-- Nothing deployed. Local project only: ~/Projects/dlyc-previz (README.md has everything)
-- Review sheets linked in ~/Previews, dated 2026-12-07
+- Nothing posted. Draft v4 is in the AI-Holly reels folder for 2026-12-07, with a link in Previews.
 
 **Next up:**
-- Vision pass on the Blender base (waits on the client's design pick)
-- Optional: tie the remaining photo sets into the frame; shoot the two missing ground angles
+- Yeti watches v4 at speed and judges lip sync, the sound picks, and whether the character still reads as pasted on.
+- Then post with the prepared caption, well before Christmas.
 
 **Notes for other environments:**
-- Drone stills carry EXIF DigitalZoomRatio; group frames by zoom before any photogrammetry solve
-- In headless Blender 5.2 the view-transform list cannot be read up front; set it with try/except, and use Raw for data passes
+- Lessons are in memory file holly-jolly-yeti-reel (one camera setup for physical gags, pin both ends of a clip to shared plates, short lead-in silence for the lip-sync model, check the frame the mouth opens before placing a sung word).
+- Task board has a Today row for the review.
