@@ -1,19 +1,18 @@
-## Session: 2026-12-06 evening ET
+## Session: Dec 7 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Reviewed a reference-trailer study and redrew the trailer structure proposal (warmth beat moved so it does not split the turning point).
-- Audited and rebuilt a 15-shot action section: solo runners now have defenders and blockers, stills animated, invented background signs, logos and modern sideline vests removed.
-- Found that every Magi 2 clip repeats one frame per second (24 fps padded to 25). Rebuilt the section on a 24 fps timeline with the repeats dropped and whole-frame cuts; a frame-difference scan is clean.
-- First Genjutsu object swap on our own clip (footwear continuity), with the hero's original footwear composited back.
-- Confirmed a long "speech" audio file was text-to-speech, not a real recording.
+- OnPoint Office: built a Snow estimates tab (home or business; plow price with salt as an option; plow only, salt only and both together, by the visit or by the season)
+- Estimates list (not sent, sent, yes, no), a customer page to share, text, email or print, and a one-tap setup of the customer, lot and billing prices when they say yes
+- Works with no signal on a wifi-only iPad (the estimate being typed stays on the device)
+- New database table plus a snow price book (one migration), unit, permission and browser tests in two engines
 
 **What's live / deployed:**
-- Nothing pushed or published. Review files in ~/Previews dated 2026-12-06.
+- Nothing yet. Branch snow-quote in the onpoint-office repo, uncommitted. Live database dry run shows only the one new migration.
 
 **Next up:**
-- Owner verdict on the rebuilt section and the structure proposal.
-- Motion-capture route for contact shots: owner buys a small football mocap pack and downloads Mixamo clips, then a Blender gray-box test.
-- Four shots in the section still unbuilt.
+- Yeti gives the go to ship (commit, database push, push main, verify)
+- Ask Devon in person to confirm the defaults and give his usual home prices
+- Try Share, Email and Text on Devon's real iPad
 
 **Notes for other environments:**
-- Magi 2 frame-repeat fix and the pan checks (invented signs, numbers, logos) are now in the action-shot-recipe skill.
+- Task board rows filed: ship the Snow estimates tab (Today) and ask Devon for defaults (Backlog)
