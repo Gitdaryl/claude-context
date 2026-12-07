@@ -1,5 +1,14 @@
+## Session: Dec 6 2026 ET (late)
+**Environment:** Antigravity IDE
+**What was done:**
+- Reels pilot storage keys saved on the Mac (live and test), checked without printing them.
+- Real-storage test of the Holly Reels pilot passed 12 of 12 on the test storage: large video upload, pull to the Mac, deliver, playback, fix, approve; test files deleted after.
 
-**Later (Dec 6 evening ET), same session:**
-- Studied a studio trailer the user sent as reference for a client's film trailer: shot-by-shot contact sheets, pacing, transcript, slow-motion check, and a same-scale structure chart comparing it with our current cut. Proposal file written next to the trailer project (research folder, dated 2026-12-06); the main script was left untouched because another session is building the trailer.
-- Character-swap (Genjutsu) candidate shots listed against the existing board test row; rule: never use the reference trailer's footage as a swap source.
-- Next up: the user picks which proposals to apply and the source for the swap test (licensed stock clip or self-shot); the build session applies them.
+**What's live / deployed:**
+- Preview build only. The live site push was blocked by the permission check and waits on Yeti's explicit go. Nothing sent to Holly.
+
+**Next up:**
+- Yeti says "push to live", then the push (tab stays hidden), Yeti's phone test, scheduled pull on the Mac.
+
+**Notes for other environments:**
+- On Holly's desk, sign in with "Have a link or a key?" and the admin key. Never "Text me a login link" (texts Holly).
