@@ -1,14 +1,19 @@
 ## Session: 2026-12-08 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Holly Jolly Christmas reel: restored lip sync on "Have a Holly" and reshaped "Jolly" by pasting a lip-synced head over his head in the action take, then removed the ghosting that paste caused by tracking his sunglasses in both takes.
-- Draft v10 is 13.8 s, one locked-off shot.
+- Made sense of two client video requests from Dec 7 (Joe Profit): an A.I. Joe reel in his minister's robe, and a theme-spot audio clip that needs a human announcer
+- Found an existing real robe photo in the book gallery; confirmed the HeyGen CLI can restyle an existing avatar look's outfit from reference photos
+- Split the audio spot into voice and music (htdemucs); measured it as a spoken announcer, not singing (ear check still owed)
+- Drafted a clarification email to the client (not sent; Yeti sends it)
+- Set a session cron watcher that starts production when the client answers; plan and limits in ~/Documents/Joe-Profit/requests-2026-12-08/PLAN.md
 
 **What's live / deployed:**
-- Nothing posted. Draft v10 is in the AI-Holly reels folder for 2026-12-07, with a link in Previews.
+- Nothing deployed. Gmail draft only. Two Master Task Board rows (Waiting).
 
 **Next up:**
-- Yeti watches v10 at speed; then post with the prepared caption, well before Christmas.
+- Yeti sends the clarification email
+- Watcher produces the A.I. Joe reel to ~/Previews once the client answers (plan credits only, capped)
+- Yeti checks the audio spot by ear, picks a voice actor and approves the cost
 
 **Notes for other environments:**
-- Everything needed to resume is in memory file holly-jolly-yeti-reel. Task board has a Today row.
+- The watcher is a session-only cron in the IDE: it dies if the IDE window closes or the Mac sleeps, and it cannot see texts.
