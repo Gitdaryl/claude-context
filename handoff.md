@@ -1,17 +1,14 @@
-## Session: Dec 8 2026, evening ET
+## Session: Dec 8 2026, evening ET (follow-up)
 **Environment:** Antigravity IDE
 **What was done:**
-- DLYC previz: built a 9-page boathouse concept PDF for the club contact (four photoreal close-ups, solid vs glass lower doors, lake elevation, upstairs plan, questions page). Everything labeled concept for discussion.
-- Fixed model drift in the photoreal takes (invented gable, extra cupola, spire) and added scripts/fix_region.py for one-region repaints.
-- Drafted a Gmail reply answering the contact's glass-doors question with the PDF attached. Not sent.
+- Sent the DLYC boathouse concept reply (glass vs solid lower doors) with the 9-page PDF to the club contact, on Yeti's OK.
 
 **What's live / deployed:**
-- Nothing sent or deployed. PDF and pages linked in ~/Previews dated 2026-12-08.
+- Reply sent 6:20 PM ET in the "Re: DLYC" thread, PDF attached.
 
 **Next up:**
-- Yeti: open the draft in the "Re: DLYC" thread, check the PDF is attached, send it.
-- Then the contact's answers to the questions and the architect drawings when they arrive.
-- Still open: east beach zero entry vs keeping the seawall.
+- Wait for the contact's door choice, answers to the questions page, and the architect drawings; then update the model.
+- Still open with Yeti: east beach zero entry vs keeping the seawall.
 
 **Notes for other environments:**
-- Project lives in ~/Projects/dlyc-previz (README "Boathouse concept pack"). Board row "DLYC: vision pass" is updated.
+- Board row "DLYC: vision pass" moved to Waiting.
