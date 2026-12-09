@@ -1,17 +1,16 @@
-## Session: 2026-12-09 ET (ship)
+
+## Session: 2026-12-09 4:50 PM ET (continued)
 **Environment:** Antigravity IDE
 **What was done:**
-- Shipped OnPoint Office "Pay per visit" (Devon's driveway snow idea: Paid now / Still owes per visit, season count) on Yeti's "ship it"
-- Rebased onto the latest main, rebuilt, retested (same 3 failures as main, none new), pushed main
+- Built a 2.5 minute narrated explainer video on what an API "version" is and how to read a provider's version-retirement notice (plain-words, one metaphor, real code line).
+- Checked the facts against the provider's own docs; voice lines whisper-checked; render checked frame by frame.
+- New folder convention: ~/Projects/explainers/<slug>/ for learning videos.
 
 **What's live / deployed:**
-- OnPoint Office main 5eca09e, Vercel production READY, confirmed in the live app bundle
-- Customers > customer > Snow paperwork > Pay per visit (lots priced per visit only)
+- Nothing published. Local video only, linked in ~/Previews.
 
 **Next up:**
-- Devon/Jay OK the customer hold line in person ("Payment is due now. We will not plow again until this invoice is paid.")
-- Repair estimate work is still uncommitted in the main OnPoint checkout (branch repair-estimate), not shipped; it also fixes the over-long what's new line that fails a test on main
-- Idea: same two buttons on the crew screen after Done
+- Yeti watches the explainer.
 
 **Notes for other environments:**
-- The what's new banner does not mention Pay per visit; tell Devon directly
+- New Meta Graph code should use v25.0 (good until Jul 29 2028).
