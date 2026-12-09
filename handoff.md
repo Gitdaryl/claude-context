@@ -1,16 +1,7 @@
 
-## Session: 2026-12-09 ET (continued)
-**Environment:** Antigravity IDE
-**What was done:**
-- Made a 69 s narrated tour video of the club board feedback portal (Liam voice, captions built in, soft music bed, tap clicks), recorded from the real page with a made-up sample member
-- Put it on the portal page in the how-it-works section, with a link from the top of the page
-- Recorder and rebuild steps live in the project README ("Tour video")
-
-**What's live / deployed:**
-- Portal redeployed with the tour video; playback checked in Chrome and Safari's engine
-
-**Next up:**
-- Yeti: watch the tour, do the iPhone drawing check, then OK the email to the client (still not sent)
+**Update (Dec 9, later):**
+- Yeti OKed the board-link email to the DLYC contact. It was NOT sent through the connector: the claude.ai Gmail connector rewrites every link (plain URL, bare domain, href, even entity-encoded) into a google.com/url redirect that expires in 24 h. Checked in RAW MIME.
+- New draft in the same thread with a "PASTE THE BOARD LINK HERE" line; the link is on Yeti's Mac clipboard. Yeti pastes it and sends from Gmail.
 
 **Notes for other environments:**
-- Re-record the tour after any visible page change (one command, no voice cost)
+- Never send an email with a link through the Gmail connector. Draft it with a paste line and have Yeti paste the link (memory gmail-connector-wraps-links).
