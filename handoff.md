@@ -1,17 +1,17 @@
-
-## Session: 2026-12-09 ET
+## Session: 2026-12-09 ET (ship)
 **Environment:** Antigravity IDE
 **What was done:**
-- OnPoint Office: built Devon's "Pay per visit" for driveway snow accounts (Snow paperwork page): season paid count, Paid now (invoice + payment + receipt email), Still owes (invoice due today saying no more plowing until paid)
-- Branch snow-pay-per-visit (f1beaf2) in ~/Projects/onpoint-office-snowpay; unit + browser tests pass (Chromium, WebKit)
+- Shipped OnPoint Office "Pay per visit" (Devon's driveway snow idea: Paid now / Still owes per visit, season count) on Yeti's "ship it"
+- Rebased onto the latest main, rebuilt, retested (same 3 failures as main, none new), pushed main
 
 **What's live / deployed:**
-- Nothing. Not pushed.
+- OnPoint Office main 5eca09e, Vercel production READY, confirmed in the live app bundle
+- Customers > customer > Snow paperwork > Pay per visit (lots priced per visit only)
 
 **Next up:**
-- Yeti: "ship it" (ship with or after repair-estimate, which fixes main's too-long update banner)
-- Devon/Jay OK the customer line: "Payment is due now. We will not plow again until this invoice is paid."
-- Maybe: same two buttons on the crew screen after Done
+- Devon/Jay OK the customer hold line in person ("Payment is due now. We will not plow again until this invoice is paid.")
+- Repair estimate work is still uncommitted in the main OnPoint checkout (branch repair-estimate), not shipped; it also fixes the over-long what's new line that fails a test on main
+- Idea: same two buttons on the crew screen after Done
 
 **Notes for other environments:**
-- Board row filed (Waiting). No db migration needed.
+- The what's new banner does not mention Pay per visit; tell Devon directly
