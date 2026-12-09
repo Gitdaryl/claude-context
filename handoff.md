@@ -1,15 +1,17 @@
-## Session: 2026-12-09 3:15 PM ET
+
+## Session: 2026-12-09 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Answered a Meta developer alert (Graph API v21.0 retires Jan 21 2027) and moved a client's Meta calls (server-side conversion tracking, scheduled sync, social posting tools) from v21.0 to v25.0
-- Made the change in clean worktrees so unfinished work on other branches was left alone; tests and a no-post token check pass on v25.0
+- OnPoint Office: built Devon's "Pay per visit" for driveway snow accounts (Snow paperwork page): season paid count, Paid now (invoice + payment + receipt email), Still owes (invoice due today saying no more plowing until paid)
+- Branch snow-pay-per-visit (f1beaf2) in ~/Projects/onpoint-office-snowpay; unit + browser tests pass (Chromium, WebKit)
 
 **What's live / deployed:**
-- Two client repos pushed and deployed (Vercel READY)
+- Nothing. Not pushed.
 
 **Next up:**
-- Confirm one real conversion event goes through on v25.0 (board row, Backlog)
-- Two feature branches still reference v21.0 and pick up the change when merged
+- Yeti: "ship it" (ship with or after repair-estimate, which fixes main's too-long update banner)
+- Devon/Jay OK the customer line: "Payment is due now. We will not plow again until this invoice is paid."
+- Maybe: same two buttons on the crew screen after Done
 
 **Notes for other environments:**
-- Any new Meta Graph code should use v25.0 (same as the Manitou Beach scripts)
+- Board row filed (Waiting). No db migration needed.
