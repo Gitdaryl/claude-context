@@ -1,7 +1,15 @@
+## Session: 2026-12-09 3:15 PM ET
+**Environment:** Antigravity IDE
+**What was done:**
+- Answered a Meta developer alert (Graph API v21.0 retires Jan 21 2027) and moved a client's Meta calls (server-side conversion tracking, scheduled sync, social posting tools) from v21.0 to v25.0
+- Made the change in clean worktrees so unfinished work on other branches was left alone; tests and a no-post token check pass on v25.0
 
-**Update (Dec 9, later):**
-- Yeti OKed the board-link email to the DLYC contact. It was NOT sent through the connector: the claude.ai Gmail connector rewrites every link (plain URL, bare domain, href, even entity-encoded) into a google.com/url redirect that expires in 24 h. Checked in RAW MIME.
-- New draft in the same thread with a "PASTE THE BOARD LINK HERE" line; the link is on Yeti's Mac clipboard. Yeti pastes it and sends from Gmail.
+**What's live / deployed:**
+- Two client repos pushed and deployed (Vercel READY)
+
+**Next up:**
+- Confirm one real conversion event goes through on v25.0 (board row, Backlog)
+- Two feature branches still reference v21.0 and pick up the change when merged
 
 **Notes for other environments:**
-- Never send an email with a link through the Gmail connector. Draft it with a paste line and have Yeti paste the link (memory gmail-connector-wraps-links).
+- Any new Meta Graph code should use v25.0 (same as the Manitou Beach scripts)
