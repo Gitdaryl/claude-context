@@ -1,17 +1,16 @@
 
-## Session: 2026-12-08 ~10 PM ET (continued)
+## Session: 2026-12-08 ~11 PM ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Joe asked for "more emotion and movement" on the A.I. Joe Walk by Faith reel. Found HeyGen Avatar 6 (released Nov 17) works through the CLI (engine type "heygen-avatar-6", not in the docs) on photo looks with a motion prompt. Updated the HeyGen CLI from v0.10 to v0.13.
-- Researched movement in Black preaching (notes in the project folder) and wrote an arc-based gesture prompt.
-- Yeti picked a hotter ElevenLabs read; rebuilt the full voice track, re-rendered on Avatar 6, and rebuilt version B with a lower third that keeps the gestures visible.
+- Built a private, keyed feedback portal for the DLYC board: the boathouse concept views, a doors vote, the open questions, a drawing studio (marker, circle, arrow, highlight, 6 colors) on every picture, and a shared notes wall.
+- Scroll-drawn blueprint background with a Leonardo-style gold layer.
+- Tested on phone (touch), desktop, landscape, 200% text, reduced motion, Safari's engine (rendering and logic), and every jump link. Live end-to-end tests passed; all test notes were permanently purged.
 
 **What's live / deployed:**
-- Nothing published. B v2 is in ~/Previews for Yeti's review.
+- Portal deployed on Vercel. It is keyed and noindex. Code and README are in ~/Projects/dlyc-portal.
 
 **Next up:**
-- Yeti reviews B v2 (lip sync by eye) and decides whether version A also gets the hot voice.
-- The Profit Touch is still blocked on Joe's words.
+- Yeti reviews the portal and draws one circle on his iPhone (real finger drawing in Safari is the one thing a test could not cover), then OKs sending the board link to the client. Claude drafts that email.
 
 **Notes for other environments:**
-- Avatar 6 recipe is in memory (heygen-cli-oauth). Write motion prompts as concrete gestures tied to quoted words, and set a rest pose.
+- Do not share the portal link or keys anywhere. They live only in the project folder on the Mac.
