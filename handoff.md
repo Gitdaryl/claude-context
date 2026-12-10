@@ -1,21 +1,19 @@
-## Session: Dec 9 2026 ET
+## Session: 2026-12-09 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Studied a YouTube video Yeti sent (Chris Koerner, "get local businesses named by ChatGPT and sell it monthly") with the channel-study skill: transcript pulled, claims checked against outside sources.
-- Finding: most of his checklist is already in our SOPs and on the fix menu. Three things are new: a rigorous AI answer test, the "if AI, what did you ask it?" follow-up question, and left-off list outreach.
-- Wrote study 13: `~/Projects/marketing-playbook/research/13-koerner-ai-visibility.md` (transcript in `research/raw/koerner-office/`).
-- Drafted `~/.claude/sop-ai-answer-test.md`. It is a DRAFT and is not wired into CLAUDE.md or local-growth.
-- Added one launch item to `~/.claude/sop-site-launch.md`: submit the site to Brave Search.
+- On Point JD: went through the new owner-on-camera footage on the NAS and transcribed all takes.
+- Built a new reel kit at social/video/jay (a copy of the klumm kit, so the scheduled klumm reels are untouched) and cut 12 owner-hosted reels, j01 to j12, in reels.mjs. Every cut was checked for clipped or stray words by whisper from local audio. The picture has not been rendered or reviewed yet.
+- Drafted voice-over scripts for later, in social/video/jay/CLONE-SCRIPTS.md. Details and rules are on the board and in the project folder.
+- Updated job-shoots/FOOTAGE.md, real-jobs/HOOK-POOL.md and the cast README.
 
 **What's live / deployed:**
-- Nothing deployed. Local files only.
+- Nothing posted, scheduled or uploaded.
+- The NAS went to sleep before picture could render. social/video/jay/finish.sh was left running on the Mac: when the NAS wakes it builds, renders and checks all 12 reels and links them into ~/Previews as "DATE On Point Jay jNN ...". Log: social/video/jay/finish.log.
 
 **Next up:**
-- Yeti decides: approve or change the draft SOP; which assistants to test; whether to soften the llms.txt wording in the launch and client-linking SOPs (outside studies say assistants rarely read that file).
-- Then run the first AI answer test on yetigroove.com and Manitou Beach.
-- yetigroove.com/llms.txt still returns the home page as HTML (existing board row W-09).
+- First thing next session: read finish.log, then look at every renders/check-jNN.jpg and fix crops or cuts before Yeti watches. If finish.sh died, run it again by hand.
+- Yeti: watch the 12 reels and say which go on the schedule.
+- Yeti: two decisions are waiting on the Master Task Board under On Point JD (Today).
 
 **Notes for other environments:**
-- Claude's recommendation from the study, not yet decided by Yeti: do not promise a client they will be named by an AI; test, fix what is known to matter, show the next test. The existing SOP wording on llms.txt stands until he rules.
-- Existing rule, still applies: no pages that rank named local rivals. Compare options, not businesses.
-- Four board rows filed Dec 9 (one Today decision, three Backlog). Session Brain row logged.
+- Board rows exist for all of the above under On Point JD. Do not file duplicates. The Session Brain row for Dec 9 has the full detail.
