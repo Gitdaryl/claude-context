@@ -1,19 +1,15 @@
-## Session: 2026-12-10 (afternoon ET)
+
+## Session: Dec 10 2026, afternoon ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Deck the Halls reel v2, from Yeti's notes on v1 (he approved the lip sync and the SFX).
-- Rebuilt on his new, tighter sung VO: 21 s, down from 29 s.
-- Added flashing chaser Christmas lights around Holly's photo on the Yeti's sweater.
-- Fixed the sweater photo floating: the track is no longer smoothed, and it anchors to the oval's bottom edge when the beard covers the top.
-- Re-shot Holly's close-up on a new still.
-- New ending per Yeti's note, with an alternate ending in drafts.
+- Roofing client host reels: re-cut all 13 from force-aligned word edges (new cut tools in the reel kit: align, cut, listen-check, voice-fingerprint check). Removed an off-camera prompt voice, trimmed half words and the host's own stumbles, re-rendered and checked every reel.
+- Rebuilt the host's voice-clone sample without the off-camera voice and re-cloned; regenerated the cloned-voice holiday draft.
 
 **What's live / deployed:**
-- Nothing posted. v2 is in ~/AI-Holly/reels/2026-12-09-deck-the-halls/ with a link in ~/Previews.
+- Nothing posted or scheduled. Review renders are in ~/Previews.
 
 **Next up:**
-- Yeti watches v2 and picks the ending. Post before Dec 25.
-- Holly Jolly v12 is still approved and unposted.
+- Yeti reviews the 13 reels and the clone listen file, picks which go on the schedule and which clone take wins; confirm deleting the old clones.
 
 **Notes for other environments:**
-- Board row "Review the Deck the Halls reel" is in Today with v2 evidence; Session Brain row logged.
+- Details are on the Master Task Board rows for this client, not here (public repo).
