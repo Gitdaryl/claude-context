@@ -1,19 +1,13 @@
-## Session: 2026-12-09 ET
+## Session: 2026-12-09 ET (addendum)
 **Environment:** Antigravity IDE
 **What was done:**
-- On Point JD: went through the new owner-on-camera footage on the NAS and transcribed all takes.
-- Built a new reel kit at social/video/jay (a copy of the klumm kit, so the scheduled klumm reels are untouched) and cut 12 owner-hosted reels, j01 to j12, in reels.mjs. Every cut was checked for clipped or stray words by whisper from local audio. The picture has not been rendered or reviewed yet.
-- Drafted voice-over scripts for later, in social/video/jay/CLONE-SCRIPTS.md. Details and rules are on the board and in the project folder.
-- Updated job-shoots/FOOTAGE.md, real-jobs/HOOK-POOL.md and the cast README.
+- On Point JD: Yeti answered the open decisions from tonight's reel session. They are recorded on the Master Task Board and in the project folder (social/video/jay/CLONE-SCRIPTS.md, job-shoots/FOOTAGE.md).
 
 **What's live / deployed:**
-- Nothing posted, scheduled or uploaded.
-- The NAS went to sleep before picture could render. social/video/jay/finish.sh was left running on the Mac: when the NAS wakes it builds, renders and checks all 12 reels and links them into ~/Previews as "DATE On Point Jay jNN ...". Log: social/video/jay/finish.log.
+- Nothing posted, scheduled or uploaded. The overnight render job (social/video/jay/finish.sh) is still waiting for the NAS.
 
 **Next up:**
-- First thing next session: read finish.log, then look at every renders/check-jNN.jpg and fix crops or cuts before Yeti watches. If finish.sh died, run it again by hand.
-- Yeti: watch the 12 reels and say which go on the schedule.
-- Yeti: two decisions are waiting on the Master Task Board under On Point JD (Today).
+- Next session: read social/video/jay/finish.log, review every check sheet, then make the first voice test and put it in ~/Previews for Yeti's ear.
 
 **Notes for other environments:**
-- Board rows exist for all of the above under On Point JD. Do not file duplicates. The Session Brain row for Dec 9 has the full detail.
+- Nothing is waiting on Yeti for this job except watching the 12 reels once they have been reviewed.
