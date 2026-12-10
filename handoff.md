@@ -1,16 +1,16 @@
+
 ## Session: 2026-12-10 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- On Point JD: the 12 owner-hosted reels rendered overnight. Reviewed every one, fixed and re-rendered seven (picture and caption fixes, two covers).
-- Voice-over test made and one draft seasonal reel (j13) built. Details are on the board.
-- Kit changes in social/video/jay: build.mjs can soften a patch behind the speaker, render.sh takes a cover time, rebuild.sh rebuilds named reels.
+- Fireworks photo request for the Manitou Beach guide ad (newspaper): searched the NAS Devils Lake July folders (2024, 2025, 2026, Lightroom processed), filtered night shots by EXIF, checked 100% crops
+- Picks copied to ~/MB-Assets/Fireworks photos for Craig 2026-12-10 (fireworks over the lake, volunteer set-up, 2024 phone set held for an owner check), sheet linked in ~/Previews
 
 **What's live / deployed:**
-- Nothing posted or scheduled. Review files are in ~/Previews, dated 2026-12-10.
+- Nothing sent
 
 **Next up:**
-- Yeti: watch the reels and say which go on the schedule.
-- Yeti: two listening checks are waiting, see the Master Task Board under On Point JD (Today).
+- Yeti picks, then send via Drive link or downsized copies (full-res files are 4-11 MB)
+- Confirm who shot the 2024 iPhone set before it goes to print
 
 **Notes for other environments:**
-- Details are in the Dec 10 Session Brain row and in the project folder. Do not file duplicate board rows.
+- 2026 has no fireworks stills, only drone video (lake index 0210 for frame grabs)
