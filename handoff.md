@@ -1,18 +1,16 @@
-
-## Session: 2026-12-10 9:15 AM ET
+## Session: 2026-12-10 ET (afternoon)
 **Environment:** Antigravity IDE
 **What was done:**
-- Joe's IngramSpark interior confirmed accepted; board row closed.
-- Fixed the hardcover jacket Ingram flagged for color profiles (PDF/X-1a, art untouched); optional 240% ink version kept in reserve.
-- Reply draft to Joe with the fixed file attached; it also asks which ISBN the hardcover title uses and flags spine and flap typos.
+- Sent the client's fixed hardcover book jacket (print-spec color fix, art unchanged) by email on Yeti's go, file attached
+- Yeti chose the current design over the ink-limited version; the ink-limited file stays in reserve
+- Task board row closed
 
 **What's live / deployed:**
-- Nothing sent. Draft waits in Gmail.
+- Nothing deployed; email sent
 
 **Next up:**
-- Yeti: open the draft on "Jacket Cover Upload error for IngramSpark" and Send.
-- When Joe answers the ISBN question: rebuild the interior copyright page if the number differs.
+- Wait for the client's answer on which ISBN the hardcover uses; rebuild the interior only if it differs
+- If the printer rejects the jacket for heavy ink, send the reserve 240% version
 
 **Notes for other environments:**
-- Files and README: ~/Archive/Clients/Joe-Profit/.../IngramSpark-2026-12-04/jacket-2026-12-10/
-- Gmail create_draft can attach local files by reference (~4 MB tested, byte-identical).
+- Details in the book project memory file, not here (public repo)
