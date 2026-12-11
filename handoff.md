@@ -1,14 +1,16 @@
 
-## Session: Dec 11 2026 (ET)
-**Environment:** Antigravity IDE (Claude Code)
+## Session: 2026-12-11 (ET)
+**Environment:** Antigravity IDE
 **What was done:**
-- Studied Jumper Media's local onboarding page (Places search, qualify, book) and explained how it works and why a copy is easy at the front end.
-- Walked Yeti through creating a Google Places API (New) key in Google Cloud project YetiGroove GBP (restricted, stored only in Yeti-Groove .env.local).
-- Built a free "listing check" prototype for YetiGroove: /listing-check page plus api/listing-search, listing-check, listing-lead, _listing. Text Search finds service-area trades; Autocomplete does not.
-- Tested endpoints and 6 headless-Chrome cases on real listings; fixed findings that over-claimed (review recency, generic category).
+- Rebuilt the Heather weekly reel for Dec 11 to 16 (five events incl. Nite Lites, Frankly Jack, Bret Maynard) with the existing template, replacing the two-event Dec 9 cut
+- Fixed an anchor/pronunciation clash ("Nite Lites" respelled to "Night Lights") and the caption dates; added the Sunday to Wednesday line
+
 **What's live / deployed:**
-- Nothing. All work is UNCOMMITTED in ~/Projects/Yeti-Groove (incl. a vercel.json rewrite). Do not commit-push until the Vercel env key and launch items are done.
+- Nothing posted or sent. Reel at ~/AI-Holly/reels/2026-12-11-weekend-heather
+
 **Next up:**
-- Yeti opens it: see README in ~/Clients/yeti-groove/files/listing-check/. Board row "YetiGroove free listing lookup" (Waiting) lists the 8 owed items (budget + quota in Google Cloud, Vercel env key, Places terms check, pricing check, compare to real Maps listing, real lead test, SEO gate, real rate limiting).
+- Yeti: watch once, confirm Nite Lites is open (change risk HIGH), post by hand
+- Next calendar listings are Dec 18; the Wed Dec 16 evening run covers Dec 17-20
+
 **Notes for other environments:**
-- Repo is public: no prices or private notes in it. Key must never be pasted into chat.
+- Holly was not texted. Board row and Session Brain row filed.
