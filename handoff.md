@@ -1,1 +1,1 @@
-- Dec 10 (IDE): Joe Profit promo audio v1 is in ~/Previews for review; a client letter is drafted in Gmail, not sent. Details on the Master Task Board.
+- Dec 10 (IDE): Joe Profit promo audio delivered to drafts; a client portal design mock made in ~/Projects/joe-portal (local only, nothing deployed). Details on the Master Task Board.
