@@ -1,1 +1,1 @@
-- Later Dec 10: Yeti is weighing a minutes-per-month allowance and a client portal for Joe (like Sam's). Proposal given in chat, nothing agreed. Profit Touch leaning to the 52 s cut only.
+- Dec 10 (IDE): Joe Profit promo audio v1 is in ~/Previews for review; a client letter is drafted in Gmail, not sent. Details on the Master Task Board.
