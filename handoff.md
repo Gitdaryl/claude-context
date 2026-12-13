@@ -1,16 +1,12 @@
 
-## Session: 2026-12-11 (ET)
+## Session: Dec 13 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Rebuilt the Heather weekly reel for Dec 11 to 16 (five events incl. Nite Lites, Frankly Jack, Bret Maynard) with the existing template, replacing the two-event Dec 9 cut
-- Fixed an anchor/pronunciation clash ("Nite Lites" respelled to "Night Lights") and the caption dates; added the Sunday to Wednesday line
-
+- Found Holly's LCAR IDX packet in Gmail (Nov 6, "IDX FORM", 9 pages), saved original + a Vendor-prefilled copy in ~/Clients/holly-griewahn/files/idx/ (overlay on the original, LCAR text untouched).
+- Filled only Yeti Groove Media LLC vendor fields (p1, p2) and Holly's known details (p2, p3). Left blank: all signatures/dates, Effective/term-end dates, broker name/license, agent license, birthdate, SSN, Yeti Groove address, website fields.
 **What's live / deployed:**
-- Nothing posted or sent. Reel at ~/AI-Holly/reels/2026-12-11-weekend-heather
-
+- Nothing sent or published.
 **Next up:**
-- Yeti: watch once, confirm Nite Lites is open (change risk HIGH), post by hand
-- Next calendar listings are Dec 18; the Wed Dec 16 evening run covers Dec 17-20
-
+- Yeti Groove Media LLC address for vendor lines; Mark's surname/license; which website URL goes on the forms (hollygriewahn.com vs hollygriewahnrealtor.com); LCAR never answered the Nov 6 questions (Vendor License Agreement missing from packet).
 **Notes for other environments:**
-- Holly was not texted. Board row and Session Brain row filed.
+- Holly's possible move to her own brokerage voids the Broker parts of this packet.
