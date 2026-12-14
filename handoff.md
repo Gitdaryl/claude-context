@@ -1,5 +1,14 @@
 
-## Session: Dec 14 2026 ET (addendum, IDX)
+## Session: Dec 14 2026 (ET)
 **Environment:** Antigravity IDE
-- Holly emailed Mark's signed/printed IDX scan (all Vendor blocks blank). Overlaid Yeti Groove vendor info, Yeti signature (12/14/2026), Holly's non-sensitive agent fields on Mark's scan: ~/Clients/holly-griewahn/files/idx/IDX-PAPERWORK-FINAL-vendor-filled-on-Marks-signed-copy.pdf
-- Flags: Mark dated everything 11-10-26 (Effective Date 11-10-26, term ends "following Nov 15"); Mark's license # reads differently on p1 vs p3; Holly license/birthdate/SSN/signature still hers. Holly watch marked done.
+**What was done:**
+- On Point JD snow scripts (driveway, commercial, church) drafted in social/video/winter-2026/SNOW-DAILY.md, story-first, no "insured", no prices.
+- Built + rendered w15 "It's snowing in Toledo" (driveway, scheduled Dec 15), w16 "They kept driving" (commercial) and w17 "Saturday night, still snowing" (church). w16/w17 NOT scheduled: held for Jay's non-solicit answer; w16 footage shows houses and a church, no shop lot.
+- Schedule cut to ice dam / snow / season only (84 -> 58 rows incl. 9 reposts filling Dec 17 to Jan 7). Backup: social/schedule-before-seasonal-only-2026-12-14.json.
+**What's live / deployed:**
+- Nothing pushed. Local schedule.json edit is what the 6 pm launchd poster reads (no restart).
+**Next up:**
+- Jan 12 to Feb 21 is empty on purpose: new snow reels, or w16/w17 once Jay clears lots. Commercial needs a shop-lot clip (Kling credits, Yeti's call).
+- Content board in Notion still has the removed d-MMDD slots.
+**Notes for other environments:**
+- Merry Christmas reel is j13 (Jay clone), scheduled Dec 24.
