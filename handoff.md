@@ -1,16 +1,17 @@
-
-## Session: Dec 16 2026 (ET)
+## Session: 2026-12-16 evening ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Life RP: every life is now its own save tab (js/lives.js); friend can start a new life without touching Dakota's. Rename, delete (click twice, kept in trash), save to a file, open from a file, Switch life in the pause menu.
-- Pulled Dakota's original life (Day 46) out of Firefox localStorage for localhost:8766 into ~/Life-RP/saves/dakotas-life-day46.liferp.json.
-- tools/tests/lives.js added, 26 checks pass; smoke, features, wagon, farm still pass.
+- Magazine partner project: caught up after a week away. Partner asked by text for the promised terms. Nothing had been sent since Dec 9.
+- Terms sheet reworded so every number reads as a proposal (still one page, privacy scan clean).
+- Terms video added as a new topic on the partner's private review page, with a web-size copy. Built and tested locally only.
+- Reply email drafted with the sheet attached. Not sent.
 
 **What's live / deployed:**
-- dakota-games.vercel.app/life-rp/ redeployed with the lives feature; imported her file on the live page and it loaded (43 people, Day 46).
+- Nothing new. Review page change is local only; email is a draft.
 
 **Next up:**
-- Get dakotas-life-day46.liferp.json to Dakota's other computer, then she opens it with "Open a life from a file" on the Vercel page.
+- Yeti texts the partner back, then OKs the review page deploy, checks the attachment and sends the draft.
+- Short call after he has looked. Demo date holds only with a yes before Christmas.
 
 **Notes for other environments:**
-- The life file holds family names, so it is deliberately not in the online build.
+- Details live in the Lake Access memory file and the task board row, not here (public repo).
