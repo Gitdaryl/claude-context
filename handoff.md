@@ -1,20 +1,20 @@
-## Session: 2026-12-16 evening ET
+
+## Session: Dec 16 2026 (ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Magazine partner project: caught up after a week away; partner had asked by text for the promised terms.
-- Terms sheet reworded so every number reads as a proposal (one page, privacy scan clean).
-- Terms video added as a new topic on the partner's private review page; Yeti deployed it; read-only live check passed.
-- Reply email drafted with the sheet attached (not sent yet).
-- Order workflow mock reworked: phone order form as the only way in, safe with no signal, plus a daily routine tab; advertiser page now has real file pickers and a print-size check per ad size.
-- Asset quality spec written (keep originals, print/web/social checks, asset records for Claude, AI-art rules).
+- Advised how to show the Ink Letter film on Christmas: YouTube Unlisted on each household's TV plus a muted call for faces; no Zoom screen share. v10 (10:50) confirmed as the latest render.
+- Live data edit: the Braden & Brie board now shows to Kiani's board as "Mum & Dad" (calls entry). Backup kept on the VPS.
+- Checked the app code: the phone Write sheet has no "Written at" box; a plain heart does not send a phone knock, a drawing does.
+- Wrote the bonus clip script v1 ("When you're away from home", 35 to 40 s) for approval. Nothing generated.
+- Filed four rows on the Master Task Board (bonus clip, real-phone test, optional Written-at box, Mum & Dad edit done).
 
 **What's live / deployed:**
-- Partner review page with the new terms topic (deployed by Yeti).
+- Family list change only (Mum & Dad). No app build change. Live build still 20261128-1922.
 
 **Next up:**
-- Yeti texts the partner, sends the email draft, then a short call.
-- Workflow mock stays internal until after the call; Yeti to add more workflow rules.
-- Test the image model's layer/SVG output on one ad before relying on it.
+- Yeti to approve or edit the bonus clip lines, and decide on the optional "Written at" box.
+- Real-phone test to clear the held knock lines.
+- Then vlib check, Liam voice, one clay shot (quote first), phone capture, end card.
 
 **Notes for other environments:**
-- Details live in the Lake Access memory file and the task board row, not here (public repo).
+- Send family links by SMS or iMessage, not Messenger. Brie and Braden share one board and one link.
