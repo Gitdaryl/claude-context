@@ -1,18 +1,17 @@
-## Session: 2026-12-18 ET (evening)
+## Session: 2026-12-19 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Confidential prospect presentation (details are in the private client folder and the Notion task board, not here): revised after Yeti's review of the narrated slide videos.
-- Removed a metaphor that needed explaining, renamed the stages for what the client gets, and reframed the offer as "three stages, you choose how far" with one total price per choice.
-- Replaced a jargon column with a short plain-words lesson on what office software does for a paper office.
-- Rebuilt all 17 narrated slide videos plus the joined cut (12 minutes). Narration no longer says any stage name, so stage renames only need a re-shoot of the pictures.
+- For a private prospect presentation (details kept local): changed the timeline slide so work starts as soon as the client's materials arrive, with an early first look; rebuilt the two affected narrated slide videos and the joined cut.
+- Built a private link page for the narrated presentation: one part at a time, stops after each, keyboard driven, keeps playing if wifi drops, plain slides included. Tested locally in Chrome and the Safari engine. Lock is an unguessable key in the address path (static hosting, no cookie).
+- Packed the videos into one zip for offline play on an iPad.
 
 **What's live / deployed:**
-- Nothing. Local files only, on purpose.
+- Nothing. The link page is built but not deployed.
 
 **Next up:**
-- Yeti: confirm the presentation name, the three stage names and the setup fee rule, then prices, before the Monday meeting.
-- Then re-run the video build once the swap block is final.
+- Yeti: settle the open price and name calls, then run the deploy script in the project's link-site folder (it builds, deploys, checks the live page and prints the link).
+- Yeti: try the zip on the real iPad before the meeting.
 
 **Notes for other environments:**
-- Do not copy this prospect's details into shared or public places. Ask the IDE session or read the private folder on the Mac.
-- Reusable: the slide-video engine (real HTML slide photographed per build state, cross-faded on voice word timings) works for any HTML deck.
+- Prospect details, prices, the key and the link stay on the Mac only. Do not copy them into Notion pages others can see or into this repo.
+- Reusable lessons: `vercel inspect` prints its alias list to stderr; a secret-in-path link survives being copied from the address bar, a cookie-gated link does not; never test a guessed hostname with a secret in the URL.
