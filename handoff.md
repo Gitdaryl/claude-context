@@ -1,19 +1,19 @@
-## Session: 2026-12-19 5:30 PM ET
+## Session: Dec 19 2026, ~6:15 PM ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Pulled the 23 Shop with a Hero photos from the Men's Club Facebook post of Dec 18 (event was Sat Dec 12 at Meijer)
-- Graded them with a pixel-only script (colour, contrast, clarity) so faces and sign text stay exact; a Nano Banana Pro "professional photography" test changed faces and garbled signs, so it was not used
-- Added a "Shop with a Hero 2026" section to /mens-club on the Manitou Beach site: the club's thank-you recap, all 23 photos uncropped with the lightbox, a link to CMR Photography's full gallery, and a hero button until Feb 1 2027
-- Kids' names and schools from the Facebook captions are kept off the site
+- Manitou Beach /mens-club: added a Shop with a Hero 2026 section with 23 photos from the Men's Club's Facebook post. The photos got a pixel-only grade (no AI regeneration), an uncropped masonry grid, a lightbox and `?hero=NN` deep links. Also fixed the spelling of a Meijer team member's name.
+- Recognition reel: 36.6 s, built in HyperFrames, set to the Village Square Waltz bed. It was posted to Manitou Beach Life on Facebook and Instagram.
 
 **What's live / deployed:**
-- manitoubeachmichigan.com/mens-club#shop-with-a-hero (Manitou-Beach commit 04fdb0d), verified headless at desktop and phone width
+- https://manitoubeachmichigan.com/mens-club#shop-with-a-hero
+- FB reel: https://www.facebook.com/reel/1702820531485519/
+- IG reel: https://www.instagram.com/reel/DhJeTXUTGE7/
 
 **Next up:**
-- Yeti: confirm with the club that parents are OK with the kids' photos on the MB site (board row, Today)
-- Optional: share the new section on the Manitou Beach Life Facebook page
-- Shared photo lightbox sits slightly off-centre in phone emulation on /ladies-club and /mens-club (pre-existing, not touched)
+- In the Facebook app, @tag the Men's Club Page on the reel. The API can't tag Pages.
+- Send a thank-you note to the event photographer with the links.
 
 **Notes for other environments:**
-- Photo masters (originals, graded, before/after sheets) are in /Users/darylyoung/MB-Assets/_Mens-Club/2026-12-18-shop-with-a-hero on the Mac
-- For real-people event photos, use the pixel grade script in that folder's review/ subfolder rather than an AI image model
+- The HyperFrames CLI needs Node 22: `export PATH=/Users/darylyoung/.nvm/versions/node/v22.23.2/bin:$PATH`.
+- The Studio live preview stutters on slow photo zooms, but the rendered MP4 is smooth (measured). Judge motion from the render.
+- The project is /Users/darylyoung/Projects/mb-social/reels/2026-12-19-shop-with-a-hero. Its post.mjs is the reusable FB + IG poster.
