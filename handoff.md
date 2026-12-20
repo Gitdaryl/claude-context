@@ -1,14 +1,18 @@
 
-## Session: Dec 19 2026 (ET)
+## Session: 2026-12-20 ET (Lake Access platform, evening)
 **Environment:** Antigravity IDE
 **What was done:**
-- Read Codex's Lake Access platform brief; created private repo Gitdaryl/lake-access-platform with AGENTS.md/CLAUDE.md, docs skeleton
-- Found npm Codex CLI broken; ChatGPT.app bundled CLI works and is logged in
-- Smoke-tested Claude-to-Codex handoff via git worktree; Codex cannot commit (sandbox), so Codex edits only, Claude commits
+- Game-designer review of the 8.92 mi circuit; Yeti chose an impossible game speed (design 300 mph, lap about 1:47) and proposed ramps, boost pads and hay-bale hairpins for the long straights.
+- Logged both in docs/DECISIONS.md; drew the lap picture (docs/design/2026-12-20-lap-thrill-map.png) with a draft prop plan (data/game/props-draft.json).
+- Dispatched two parallel Astra (GPT-6.3) tasks: tiled terrain (branch codex/terrain-tiles) and driving prototype (branch codex/driving-prototype).
+
 **What's live / deployed:**
-- github.com/Gitdaryl/lake-access-platform (private), 3 commits on main
+- Private repo Gitdaryl/lake-access-platform, main at aaffddb. Nothing public.
+
 **Next up:**
-- First scoped Codex task: Devils Lake feasibility (boundary, data sources, licensing) per brief section 8 step 1
-- Yeti to answer brief section 10 questions (boundary, driveable roads, devices)
+- Review both Astra branches adversarially, merge --no-ff (standing authority), then run the driving prototype headless and look at it.
+- Real recent iPhone and Android test (still owed).
+- Yeti to confirm or change the proposed props, speed and lap target after he plays it.
+
 **Notes for other environments:**
-- Do not use the npm codex; see memory lake-access-platform-codex. Nothing agreed with Dennis on ownership.
+- Repo is private; no client money or Dennis terms are in it. Codex can only edit files; Claude commits.
