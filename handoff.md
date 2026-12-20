@@ -1,19 +1,17 @@
 ## Session: 2026-12-20 (ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Lake Access driving prototype: rules pass merged (no village hay, 3 m corridor margin, lake costs +20 s recovery); 0.75 road-width zones at the two canal crossings and the 50 degree bend merged; building footprints (2,679) and a tree canopy grid merged as separate data files; tiled terrain, far terrain, 652 cross streets and three cameras (low, roof 2.1 m, high; key C) merged. All checks pass on main (16 sim tests, scenery, far terrain, world, footprints, canopy).
-- Real-world capture: GPS track and 360 video of the lap analysed (lap fully covered, camera clock was reset so sync is by motion, about 30 s offset good to 10 s). Footage stays on the NAS, never in the repo.
-- Ran three Astra tasks in parallel on separate worktrees; Claude reviewed each, verified the key numbers independently and checked the scenery in a headless browser.
+- Lake Access driving game: analysed a real GPX drive of the lap, loaded the 360 drive footage onto the NAS and synced it to GPS.
+- Dispatched and reviewed four Codex Astra tasks: road widths (one-lane canal zones), building footprints and tree canopy data, ground scenery (tiled terrain, far terrain, cross streets, three cameras), buildings and trees in the page.
+- Fixed far-lake speckle myself (lake lift), verified renders in headless Chromium at desktop and phone size.
 
 **What's live / deployed:**
-- Pushed to the private repo's main branch only. Local game at http://127.0.0.1:8772/drive/ (a Python server on this Mac; reload to see the new scenery). Nothing deployed publicly.
+- Private repo Gitdaryl/lake-access-platform main updated (all four tasks merged and pushed). Local game server port 8772 serves main.
 
 **Next up:**
-- Task to draw buildings and trees (data is ready), including a fix for the far lake bed showing through the water at the horizon.
-- Owner decision: game road width versus 55 real buildings within the 8 m half width (26 on the east side).
-- Phone frame-rate test (logarithmic depth buffer may be costly); check the result against the real drive footage.
-- Owner plays the narrow zones; decide on a brake board before them.
+- Phone frame-rate test on a real iPhone and Android.
+- Decide game road width versus 55 overlapping real buildings; decide whether a brake board is needed before the canal zones.
+- Check scenery against the drive footage (local only).
 
 **Notes for other environments:**
-- Board rows and the decision log are updated; memory file lake-access-platform-codex.md has the capture facts.
-- Footprints and footage-derived data must stay out of any public repo; this handoff file goes to a public context repo, so it names no personal or client details.
+- Drive footage and GPX show people, plates and houses: they stay on this Mac and the NAS.
