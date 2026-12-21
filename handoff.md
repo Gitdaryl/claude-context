@@ -1,14 +1,17 @@
-
-## Session: 2026-12-20 ET (late)
+## Session: 2026-12-21 morning ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Same private prospect presentation (details local only): added one slide and narrated video that answers "pen and paper works fine", plus a live question demo that uses made-up data. Videos, private link page (all local checks pass) and offline iPad zip rebuilt. Previous version kept as a dated backup.
+- Private prospect presentation (local only, details in the IDE memory file, not here): the firm name and web address arrived by text this morning and are now in the deck, the printed checklists and the presenter notes.
+- Three of the 17 narrated parts re-shot (two short voice lines changed), joined cut rebuilt, private link page rebuilt and tested (104 checks pass), iPad zip rebuilt.
+- Fixed the link page build so working notes beside number values are stripped before anything ships.
+- Answered two strategy questions in chat (what a fuller system could look like, and lump sum versus monthly pricing). Nothing accepted or built from either.
 
 **What's live / deployed:**
-- Nothing new.
+- Nothing. The link page is still local until Yeti runs its deploy script.
 
 **Next up:**
-- Yeti: decide which tier the new item belongs to and what it costs, set up the live demo chat, run the link-site deploy script, test the zip on the iPad. Meeting Mon Dec 21, 5 pm.
+- Yeti: text the prospect that the web address is bought, decide who holds it long term, decide whether the setup fee can be split in two, run the deploy script, try the zip on the iPad, practice the live trick once.
+- After the meeting: record her decision and the answers to the open questions.
 
 **Notes for other environments:**
-- Lesson: do not argue with a buyer who likes paper. Show the one thing paper cannot do (tell you something before you ask), then let them try it live on pretend data.
+- This prospect is confidential. Do not copy names, prices or the link anywhere shared.
