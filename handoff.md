@@ -1,17 +1,16 @@
 ## Session: 2026-12-20 (ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Lake Access driving game: analysed a real GPX drive of the lap, loaded the 360 drive footage onto the NAS and synced it to GPS.
-- Dispatched and reviewed four Codex Astra tasks: road widths (one-lane canal zones), building footprints and tree canopy data, ground scenery (tiled terrain, far terrain, cross streets, three cameras), buildings and trees in the page.
-- Fixed far-lake speckle myself (lake lift), verified renders in headless Chromium at desktop and phone size.
+- Lake Access racing game: merged buildings and trees, road widths round 1 and 2, twin Lakeview lane, no centre dashes to main.
+- Measured road widths and painted lines from the 360 drive video (top-down grid tool tools/footage/ipm.py). Real roads are 5 to 7 m, not the 16 m arcade road. Widths now in metres in data/game/road-widths.json, markings in data/game/road-markings.json, racing kerbs off.
+- Tests: sim 17 pass, scenery 7 pass, world check 7 pass. Bot lap still valid.
 
 **What's live / deployed:**
-- Private repo Gitdaryl/lake-access-platform main updated (all four tasks merged and pushed). Local game server port 8772 serves main.
+- Pushed to the private repo main (c28be08, then 5a8ef03). Nothing deployed publicly.
 
 **Next up:**
-- Phone frame-rate test on a real iPhone and Android.
-- Decide game road width versus 55 overlapping real buildings; decide whether a brake board is needed before the canal zones.
-- Check scenery against the drive footage (local only).
+- Measure cross-street widths; check building heights and roof shapes against footage; asphalt and sky colour; summer re-check of widths (snow hides pavement).
+- Phone frame-rate test; brake board before canal zones.
 
 **Notes for other environments:**
-- Drive footage and GPX show people, plates and houses: they stay on this Mac and the NAS.
+- Footage-derived comparison pictures stay on this Mac only (people, plates, houses).
