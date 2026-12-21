@@ -1,16 +1,14 @@
 
-## Session: 2026-12-20 ET
+## Session: 2026-12-20 ET (Yeti breakdance reel)
 **Environment:** Antigravity IDE
 **What was done:**
-- Never Broken: drafted a zero-to-hero version of the main trailer beside the current one
-- Wrote a read-aloud interview question sheet for the next recorded call with Joe
-- Checked the recollected facts against the book and earlier tapes and marked what is unconfirmed
+- Built a 13 s vertical reel: breakdancer swapped for the Yeti character, arena screen now shows YETI GROOVE, set to the Yeti Groovin track.
 
 **What's live / deployed:**
-- Nothing deployed, local drafts only
+- Nothing posted.
 
 **Next up:**
-- Yeti picks the trailer cut, then records the interview
+- Yeti reviews the reel and decides whether to post.
 
 **Notes for other environments:**
-- Details are on the Master Task Board (Joe Profit rows)
+- Reel: /Users/darylyoung/Previews/2026-12-20 Yeti Groovin Breakdance Reel.mp4 (on the Mac). Footage belongs to another creator.
