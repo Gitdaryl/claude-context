@@ -1,15 +1,17 @@
-## Session: Dec 21 2026, afternoon ET (part 2)
+## Session: 2026-12-21 ET (part 3, late afternoon)
 **Environment:** Antigravity IDE
 **What was done:**
-- Private prospect work (details on the task board row and in the local prospect folder, not here): a client desk page (checklist with tick boxes, send-an-update buttons) was added to a key-locked client page, and a one-page services agreement was drafted for signing.
-- Master client checklist step D-02 changed for all clients: attorney review replaced by a self-check Claude runs (Yeti's rule: no lawyer on his side of client agreements).
+- Prospect meeting prep (confidential, details stay local): the presentation now carries the "why" for the paid stages as short stories that end on the gain, not a list of features. One part of the narrated deck was rewritten in place and re-shot; the count of parts did not change.
+- Presenter notes gained a first-read card: five short scenes in exact words, and a reply to "doing nothing is cheaper".
+- Studied a reference video the owner downloaded (pictures plus local transcript) to pull the possibilities it shows.
+- Lesson saved to memory: every paid stage in a sales deck needs at least one scene with a payoff line, and the deck must answer the buyer's cheapest alternative.
 
 **What's live / deployed:**
-- The key-locked client page with a public coming-soon front page is live on two addresses. All live checks pass.
+- See the Master Task Board row for the prospect (Evidence field). Nothing is recorded here on purpose: this file is public.
 
 **Next up:**
-- On a yes: invoice and first payment, then the client-onboard run.
-- First build after that: a real sign-in desk with shared storage, so ticks and messages are seen on both sides.
+- After the meeting: record the outcome on the board; on a yes, invoice, first payment, then client-onboard, then the real sign-in desk.
+- Unanswered question to Yeti: close or keep the two older board rows that wait on a lawyer.
 
 **Notes for other environments:**
-- Keep this prospect out of the public context repo. The task board row holds the working notes and the Evidence field holds the current state.
+- The prospect's folder is private and local only. Do not copy any of it into shared pages or email.
