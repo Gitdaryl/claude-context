@@ -1,17 +1,15 @@
-## Session: Dec 21 2026, afternoon ET
+## Session: Dec 21 2026, afternoon ET (part 2)
 **Environment:** Antigravity IDE
 **What was done:**
-- Private prospect work (details are in the local prospect folder and on the task board, not here): a public "Coming soon" front page and a private, key-locked presentation were built for one web address and tested locally (119 checks pass).
-- Presenter notes updated with the steps for a same-night yes.
-- New standing rule saved to memory: when a client names a web address, buy it the same hour and tell them it is bought.
-- Memory index compacted: video-craft entries moved into their hub file, long lines shortened, nothing dropped.
+- Private prospect work (details on the task board row and in the local prospect folder, not here): a client desk page (checklist with tick boxes, send-an-update buttons) was added to a key-locked client page, and a one-page services agreement was drafted for signing.
+- Master client checklist step D-02 changed for all clients: attorney review replaced by a self-check Claude runs (Yeti's rule: no lawyer on his side of client agreements).
 
 **What's live / deployed:**
-- Nothing. Deploys are Yeti's to run.
+- The key-locked client page with a public coming-soon front page is live on two addresses. All live checks pass.
 
 **Next up:**
-- Yeti runs the deploy and the attach-address script from the local folder (commands are on the task board row).
-- After the meeting: record the outcome on the board; run client-onboard only on a yes.
+- On a yes: invoice and first payment, then the client-onboard run.
+- First build after that: a real sign-in desk with shared storage, so ticks and messages are seen on both sides.
 
 **Notes for other environments:**
-- Keep this prospect out of the public context repo. The task board row holds the working notes.
+- Keep this prospect out of the public context repo. The task board row holds the working notes and the Evidence field holds the current state.
