@@ -1,17 +1,17 @@
-## Session: 2026-12-21 morning ET
+## Session: Dec 21 2026, afternoon ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Private prospect presentation (local only, details in the IDE memory file, not here): the firm name and web address arrived by text this morning and are now in the deck, the printed checklists and the presenter notes.
-- Three of the 17 narrated parts re-shot (two short voice lines changed), joined cut rebuilt, private link page rebuilt and tested (104 checks pass), iPad zip rebuilt.
-- Fixed the link page build so working notes beside number values are stripped before anything ships.
-- Answered two strategy questions in chat (what a fuller system could look like, and lump sum versus monthly pricing). Nothing accepted or built from either.
+- Private prospect work (details are in the local prospect folder and on the task board, not here): a public "Coming soon" front page and a private, key-locked presentation were built for one web address and tested locally (119 checks pass).
+- Presenter notes updated with the steps for a same-night yes.
+- New standing rule saved to memory: when a client names a web address, buy it the same hour and tell them it is bought.
+- Memory index compacted: video-craft entries moved into their hub file, long lines shortened, nothing dropped.
 
 **What's live / deployed:**
-- Nothing. The link page is still local until Yeti runs its deploy script.
+- Nothing. Deploys are Yeti's to run.
 
 **Next up:**
-- Yeti: text the prospect that the web address is bought, decide who holds it long term, decide whether the setup fee can be split in two, run the deploy script, try the zip on the iPad, practice the live trick once.
-- After the meeting: record her decision and the answers to the open questions.
+- Yeti runs the deploy and the attach-address script from the local folder (commands are on the task board row).
+- After the meeting: record the outcome on the board; run client-onboard only on a yes.
 
 **Notes for other environments:**
-- This prospect is confidential. Do not copy names, prices or the link anywhere shared.
+- Keep this prospect out of the public context repo. The task board row holds the working notes.
