@@ -1,17 +1,23 @@
-## Session: 2026-12-21 ET (part 4, evening)
+
+## Session: Dec 23 2026 (ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- After a prospect meeting: transcribed the recording locally and wrote private meeting notes.
-- Rebuilt a client-supplied AI logo picture as line art (SVG, 11 versions plus PNGs), matched its lettering to two open-licence typefaces by measurement, and wrote a starter brand kit (colours with contrast numbers, fonts, which file to use where).
-- Put the rebuilt logo on a private preview page only; the public coming-soon page was not changed.
-- Removed the temporary publish sign-in from the VPS and marked that copy as older than the Mac.
+- Holly IDX: MiRealSource accepted the IDX request and sent a PIC (Paragon) platform invite; Yeti registered Yeti Groove Media and created an application for Holly's site. MiRealSource dataset shows Pending, nothing approved yet.
+- John Foune (MiRealSource) said the feed includes sold data but not expired or withdrawn listings; fees and term for the agreement are LCAR's to answer.
+- Update emailed to Holly (stage plus her expired-listings question; answer: no MLS scraping, revisit after the feed is live).
+- Reviewed the PIC Terms of Use from a screen recording; flagged publishing, derivative-products and termination/data-destroy clauses.
+- Drafted follow-up questions to MiRealSource (sent by Yeti) and a note to LCAR for fees, term and the Vendor License Agreement (draft, unsent).
+- Wrote down how IDX works across several clients (per broker, per MLS).
 
 **What's live / deployed:**
-- A private preview page changed. Nothing public changed.
+- Nothing deployed. No site code changed.
 
 **Next up:**
-- Yeti to approve the rebuilt logo before the client sees it. Details are on the Master Task Board row and in the Session Brain (Notion), not here.
+- Wait for MiRealSource's reply; nudge Mon Dec 28 if quiet.
+- Yeti to read and send the LCAR draft (fees, term, Vendor License Agreement).
+- Fill the PIC Application Profile text and save; optional referrer domain setting.
+- Update task board row X-02 (broker consent / IDX), still shows Waiting from Nov 6.
+- Do not build anything that publishes feed data until the publishing question is answered in writing.
 
 **Notes for other environments:**
-- This is a confidential prospect: names, prices, links and files stay out of this handoff. Mobile and Cowork should read the Master Task Board row for it. Publishing from the VPS copy is off; the Mac is the master.
-- Reusable lesson: a picture model cannot write SVG. Set the words in real fonts as outlines and trace only the drawn part.
+- PIC credentials live only in the PIC portal; never paste them in chat or the repo.
