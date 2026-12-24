@@ -1,16 +1,17 @@
-
-## Session: 2026-12-23 ET
+## Session: Dec 23 2026 (ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Moved phone-texting jobs out of the early morning: lead-catcher first run 7:20 -> 9:00; social-insights collect 8:05 -> 9:00; Monday social report 8:30 -> 9:30. Reloaded in launchd, verified. Backups: /Users/darylyoung/.claude/tools/inbox-watch/backup-2026-12-23/
-- Sunny Skies check: no Mac jobs; VPS cron already commented out, pm2 ss-config stopped; 5 cloud routines already disabled. Nothing live.
+- Status check on the Devils Lake racer game (YetiGroove product): driving prototype and measured road widths merged Dec 20, not yet human-played.
+- Rewrote PROJECT_BRIEF, README and routing docs so the project is described as a YetiGroove product; added an ownership section.
+- Wrote the lidar task spec (docs/tasks/07-lidar-roofs-trees.md) and dispatched 07a (feasibility) to Astra; running overnight.
+- Retitled the game's Notion board rows to "Racer game: ..." and added a lidar row.
 
 **What's live / deployed:**
-- Nothing pushed. Local launchd changes only.
+- Game repo main pushed (docs only). Nothing deployed.
 
 **Next up:**
-- ops-watch still runs 7:00 and texts only when something is broken (left as is, Yeti to decide).
-- Optional tidy: delete the commented Sunny Skies cron lines and pm2 ss-config on the VPS.
+- Review 07a (scheduled for 8:23 AM Dec 24 in the open session), then decide on 07b.
+- Terrain into the driving page; Yeti playtest and landmark list; renames and licence file deferred.
 
 **Notes for other environments:**
-- None.
+- Footage stays on the NAS and the Mac, never in the repo.
