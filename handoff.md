@@ -1,11 +1,14 @@
 
-## Session: 2026-12-25 ET (family trip shirt)
+## Session: 2026-12-25 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- One-line art shirt design: castle + fireworks, with and without a row of family figures; cutter SVGs made
+- Checked social handles for a new name and wrote a sign-up sheet
+
 **What's live / deployed:**
 - Nothing
+
 **Next up:**
-- Pick a version, add name/year lettering
+- Yeti does the account sign-ups (row on Master Task Board)
+
 **Notes for other environments:**
-- Files in ~/Projects/disney-family-shirt
+- Details are on the task board
