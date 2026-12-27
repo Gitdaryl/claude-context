@@ -1,15 +1,14 @@
-## Session: Dec 27 2026 (afternoon ET)
+## Session: Dec 27 2026 (late afternoon ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Joe Profit book: hardcover jacket and case cover rebuilt at the printer's size, checked, saved in the client folder
-- Upload email drafted in Gmail, not sent
+- Joe Profit: private client page built and checked, with a one minute explainer video at the top
 
 **What's live / deployed:**
-- Nothing from this piece
+- The client page is live. It shows nothing without the private link
 
 **Next up:**
-- Yeti looks at the two proof pictures, puts the three print files on Drive, pastes the link and sends the draft
-- A client page for the same client was still being built when this was written
+- Yeti opens the private link on an iPhone, then pastes it into the Gmail draft and sends
+- Send the book upload email first
 
 **Notes for other environments:**
-- Do not send the older Dec 19 template draft, it is out of date. Details are in the Master Task Board row.
+- Never write the private link in notes or chat. Details are in the Master Task Board rows.
