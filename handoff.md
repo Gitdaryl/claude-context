@@ -1,15 +1,15 @@
 ## Session: Dec 27 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Picture book project: built a 44 second character reel from the finished pages (local only)
-- Marketing rules from Yeti saved to memory
+- Built the first real task list for the Yeti Sidekick Mac app (12 tasks, checked with the app's own loader)
+- Closed one finished board row and added two new ones
 
 **What's live / deployed:**
-- Nothing new
+- Nothing deployed
 
 **Next up:**
-- Yeti watches the reel, then the author and illustrator approve it before any posting
-- Author email was sent Dec 26, waiting on a reply
+- Yeti imports the file in Sidekick (Data > Import and replace) and says what is missing
+- The Master Task Board's Today pile needs a clean-out
 
 **Notes for other environments:**
-- The Dec 26 test reel is replaced by this one; details are in the Task Board row
+- Sidekick import replaces everything, including wins. Later loads must start from the live store.
