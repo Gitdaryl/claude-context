@@ -1,15 +1,15 @@
-## Session: Dec 27 2026 ET
+## Session: Dec 27 2026 (afternoon ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Built the first real task list for the Yeti Sidekick Mac app (12 tasks, checked with the app's own loader)
-- Closed one finished board row and added two new ones
+- Joe Profit book: hardcover jacket and case cover rebuilt at the printer's size, checked, saved in the client folder
+- Upload email drafted in Gmail, not sent
 
 **What's live / deployed:**
-- Nothing deployed
+- Nothing from this piece
 
 **Next up:**
-- Yeti imports the file in Sidekick (Data > Import and replace) and says what is missing
-- The Master Task Board's Today pile needs a clean-out
+- Yeti looks at the two proof pictures, puts the three print files on Drive, pastes the link and sends the draft
+- A client page for the same client was still being built when this was written
 
 **Notes for other environments:**
-- Sidekick import replaces everything, including wins. Later loads must start from the live store.
+- Do not send the older Dec 19 template draft, it is out of date. Details are in the Master Task Board row.
