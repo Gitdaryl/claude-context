@@ -1,11 +1,15 @@
-
-## Session: 2026-12-26 (ET)
+## Session: Dec 27 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Devils Lake racer: lidar 07b footage-checked and merged, tree wire fix, renderer on lidar, winter look default, evergreen mapper from the drive video (experimental).
+- Picture book project: built a 44 second character reel from the finished pages (local only)
+- Marketing rules from Yeti saved to memory
+
 **What's live / deployed:**
-- Private repo main at 1153ef8 pushed. Evergreen list is off by default.
+- Nothing new
+
 **Next up:**
-- Yeti's call: invest in per-frame pose refinement for the evergreen map, or wait for the spring recording. Playtest of the drive page, landmark list, drone village test.
+- Yeti watches the reel, then the author and illustrator approve it before any posting
+- Author email was sent Dec 26, waiting on a reply
+
 **Notes for other environments:**
-- Status only. No footage or client data in this note.
+- The Dec 26 test reel is replaced by this one; details are in the Task Board row
