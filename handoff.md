@@ -1,12 +1,16 @@
-
-## Session: Dec 27 2026 ET (cont.)
+## Session: Dec 27 2026 (ET), addendum
 **Environment:** Antigravity IDE
 **What was done:**
-- Devils Lake racer: evergreen map camera pose now follows the roads between GPS fixes (global time offset and yaw bias fitted once). Junction detections up (e.g. 2 to 6), repeatability of picks still low (about 25 percent), so the list stays experimental, off by default.
+- Devils Lake racer: roadside evergreens and hedges list (112 records, checked by eye twice) merged to main and pushed. On by default; `?roadside=0` turns it off.
+- Recall is thin (near the road 2 of 9, mid 1 of 16 on a small hand-labelled set); 9 of 12 marks sit on real evergreens. About a quarter of records are within 14 m of the game lap.
+
 **What's live / deployed:**
-- Pushed to the private game repo main only. Nothing public.
+- Devils Lake racer repo main merge 20c3a81 pushed. Nothing deployed.
+
 **Next up:**
-- Yeti: playtest the drive page, landmark list, drone village test, spring recording when it suits.
-- Optional: open the NAS camera originals (.insv) for gyro or denser GPS.
+- Poles and wires (check that lidar pole and wire peaks are not narrow conifers first).
+- Review the confidence 30 to 49 candidates by eye for more recall.
+- Need the Highland Inn location from Yeti as a hedge test case.
+
 **Notes for other environments:**
 - None.
