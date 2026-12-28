@@ -1,15 +1,18 @@
 ## Session: Dec 28 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Ladies Club: built the 2027 festival sponsor page, sign-up form and private photo link for Platinum sponsors (tested locally with fake services)
-- Updated the sponsor packet to v2 and drafted the reply to the club
+- Ladies Club 2027 festival update published to Manitou Beach (commit 54c14d0)
+- Checked the live club, sponsor and vendor pages on phone and desktop sizes
+- Confirmed the online sponsor list is empty: the club works on paper
+- Reply to the club redrafted around paper forms
 
 **What's live / deployed:**
-- Nothing. Code is uncommitted in the Mac worktree Manitou-Beach-lllc, branch lllc-2027
+- manitoubeachmichigan.com/ladies-club/sponsor, plus updated /ladies-club and /ladies-club/vendor
 
 **Next up:**
-- Yeti reviews the preview pictures and the Gmail draft, then says publish
-- After go-live, send the club the direct link
+- Yeti pastes the sponsor page link into the Gmail draft, reads it and sends it
+- Decide the ad price line before packets go out mid-February
+- Waiting on the club: T-shirts, vendor fees and deadline, who gets sign-up emails
 
 **Notes for other environments:**
-- Do not submit the sponsor form on a Vercel preview: it writes to the real sponsor list and emails the club
+- Do not send test entries through the live sponsor form: it emails the club
