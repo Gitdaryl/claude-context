@@ -1,16 +1,14 @@
-## Session: December 28, 2026 ET (evening)
+## Session: December 28, 2026 ET (correction)
 **Environment:** Antigravity IDE
 **What was done:**
-- Published the Manitou Beach video approval pages: a reel desk for Yeti and a private yes page for owners
-- Added two rounds of changes to the $80 video, shown before payment
+- Corrected the payment test step for the Manitou Beach $80 video: never place a real card order and refund it, because Stripe's agreement prohibits it. Use a Stripe sandbox
 
 **What's live / deployed:**
-- Manitou Beach main 6021266. Locks and real storage checked on the live site
+- No change. Manitou Beach main is still 6021266
 
 **Next up:**
 - Yeti tries the TEST video on the reel desk
-- Turn on the hourly Mac job, one real $80 order and refund, then the first 5 businesses
-- Free videos for new signups stay off until the wording matches the Terms
+- Sandbox payment test, the hourly Mac job, then the first 5 businesses
 
 **Notes for other environments:**
-- Do not turn on the free ads switch. Details are in the Master Task Board launch row
+- This replaces the "one real $80 order and refund" step in the earlier handoff today
