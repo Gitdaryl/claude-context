@@ -1,15 +1,14 @@
-## Session: 2026-12-28 ET (evening, part 2)
+## Session: Dec 28 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- MB: free event promo card built on the owner's video approval page (not published)
-- Weekly Holly and Yeti video: plain winter look, plus a yearly looks calendar that makes pictures 21 days ahead for seasons, holidays and big events
-- First event look made (Tip-Up), waiting for Yeti's OK
+- OnPoint: analyzed posted reel performance (views and likes), filled the Jan 14 to Feb 20 posting gap with 17 never-posted reels
 
 **What's live / deployed:**
-- Nothing new. Both video automations are off.
+- Local posting schedule updated (auto-poster reads it); nothing pushed
 
 **Next up:**
-- Yeti: approve the Tip-Up pictures, OK the Wednesday restart (suggested Jan 13), OK the event promo page
+- Add the two Meta insights permissions to the OnPoint token for watch-time data
+- Cover/hook tune-ups before making new reels
 
 **Notes for other environments:**
-- Details are on the Master Task Board
+- Real people and real job footage perform best for OnPoint; avoid YouTube reposts
