@@ -1,17 +1,16 @@
-
-## Session: Dec 27, 2026 (ET)
+## Session: Dec 27 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Ink Letter family app: fixed iPhone home-screen gate, sent-heart fade, multi-select send for handwriting, Skip/Next, "reads together" for linked households, real eraser, replay-on-double-tap bug, reply button, Tell Papa feedback box.
-- Poll on the Mac checks the feedback box every 20 min and drops a handoff file for Yeti Chief of Staff plus a desktop notification.
+- Pirate ship ambience video (for fun, YouTube): fixed the flag edges and clouds, added code-drawn gulls that fly, land on the crossbar and flee the kraken
+- Put in 42 songs in a two-voyage story order and rendered the first full cut, 2 h 9 min
+- Wrote the YouTube chapter list
 
 **What's live / deployed:**
-- Ink Letter app build 20261227-2300 (ink.yetigroove.com). Rollback chain: 2300 > 2100 > 1800 > 1700 > 1500.
-- launchd job com.yetigroove.ink-feedback-watch.
+- Nothing uploaded. Files are on the Mac in /Users/darylyoung/Projects/pirate-ambience/renders/
 
 **Next up:**
-- Kiani's tablet photo upload needs a Fully Kiosk PLUS licence (or send photos from a phone); Braden to say which device he used.
-- Watch for first Tell Papa messages; triage via the handoff files.
+- Yeti watches the full cut and gives notes on volume (music, sea, gull cries, splash)
+- Then thumbnail, title, description, upload
 
 **Notes for other environments:**
-- Chief of Staff: new files named HANDOFF-ink-feedback-*-claude-r1.md appear in the Sidekick coordination folder; each carries a suggested Sidekick task for Daryl to add by hand.
+- Volume changes take a couple of minutes, no re-render; new songs mean a re-render of about 20 minutes
