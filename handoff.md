@@ -1,14 +1,15 @@
 ## Session: Dec 28 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- New YouTube ambience channel, "Once Upon a Tempo" (for fun): name, channel picture, banner and tagline approved
-- First video (pirate ship, 2 h 9 min): sound, thumbnail A approved; title, description, chapters written; 4K version rendering
+- Ladies Club: built the 2027 festival sponsor page, sign-up form and private photo link for Platinum sponsors (tested locally with fake services)
+- Updated the sponsor packet to v2 and drafted the reply to the club
 
 **What's live / deployed:**
-- Nothing uploaded. Channel art: /Users/darylyoung/Projects/once-upon-a-tempo/brand/ . Upload kit: /Users/darylyoung/Projects/pirate-ambience/youtube/
+- Nothing. Code is uncommitted in the Mac worktree Manitou-Beach-lllc, branch lllc-2027
 
 **Next up:**
-- Yeti creates the channel and claims the handle, then uploads the 4K file
+- Yeti reviews the preview pictures and the Gmail draft, then says publish
+- After go-live, send the club the direct link
 
 **Notes for other environments:**
-- AI use must be ticked Yes when uploading
+- Do not submit the sponsor form on a Vercel preview: it writes to the real sponsor list and emails the club
