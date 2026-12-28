@@ -1,15 +1,13 @@
-## Session: Dec 28 2026 ET, later
+## Session: Dec 28 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Wrote the COS handoff for the Manitou Beach video ads ($80 offer and 3 free ads per listing)
-- Updated three existing board rows, added none
+- Joe Profit book: read the printer's file warning, found the likely cause, built corrected cover files, drafted the reply
 
 **What's live / deployed:**
-- Nothing new
+- Nothing
 
 **Next up:**
-- COS puts the two suggested Sidekick tasks in front of Yeti
-- Build order: attorney wording, $80 page, tracker and approval step, then invite the first 5 businesses
+- Yeti: put the two v2 covers in Dropbox and send the Gmail draft (details on the task board)
 
 **Notes for other environments:**
-- Do not switch on VITE_AD_INTAKE_OPEN yet: it opens the whole free ads program
+- Details are on the Master Task Board row, not here
