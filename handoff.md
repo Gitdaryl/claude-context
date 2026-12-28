@@ -1,19 +1,17 @@
-## Session: December 28, 2026 ET (final)
+## Session: December 28, 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Manitou Beach: published $80 video ad ordering on the business page, with a refund rule and updated Terms, Privacy and photo form wording
-- Ad posting tool: paid buyers get their own "your video ad is live" email with a download link, and a paid ad will not post without the paid disclosure line
-- Ladies Club 2027 sponsor page published
+- Built one approval workflow for Manitou Beach business videos (free, plan and paid): made, Yeti's yes, owner's yes, calendar, posted, owner told
+- Added a reel desk page for Yeti, a private yes page for owners, and a Mac tool that fills the calendar and writes Chief of Staff notes
+- The Mac posting tool now refuses a business ad without a saved owner yes
 
 **What's live / deployed:**
-- manitoubeachmichigan.com/business#video-ads (commit fc05e31)
-- The free ads program is still switched off
+- Nothing on the site. The work is uncommitted on branch reel-review
 
 **Next up:**
-- Yeti: place one real $80 order and refund it, to prove live payment
-- Yeti: attorney look at the refund paragraph; tell Devil's Lake Water Sports their ad picture is on the page
-- Ladies Club vendor details after January 7
+- Yeti reviews the preview pictures and says publish
+- One real test, then the hourly Mac job, then the first 5 businesses, then the free ads switch
+- Signup campaign only after the process works from start to finish
 
 **Notes for other environments:**
-- Refund rule: full refund before production starts, none after. Buyers keep their video. Do not promise unlimited changes.
-- When a paid order comes in, its ad needs its own paid row in ad-log.json; example at the top of post-ad.mjs
+- Do not turn on the free ads switch. Details are in the Master Task Board launch row
