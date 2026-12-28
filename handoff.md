@@ -1,17 +1,17 @@
-## Session: December 28, 2026 (afternoon, ET)
+## Session: December 28, 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Manitou Beach: built the $80 video ad section with card payment, plus updated Terms, Privacy and photo form wording. Tested on this Mac only.
-- Ladies Club: reply and packet are out, club has answered. Board rows updated.
+- Manitou Beach: published $80 video ad ordering on the business page, with a refund rule and updated Terms, Privacy and photo form wording
+- Ladies Club 2027 sponsor page published earlier the same day
 
 **What's live / deployed:**
-- Ladies Club 2027 sponsor page (published earlier today). The $80 ad section is NOT live.
+- manitoubeachmichigan.com/business#video-ads (commit fc05e31)
+- The free ads program is still switched off
 
 **Next up:**
-- Yeti: OK to publish the $80 section, and decide the refund rule.
-- After publishing: one real order and refund to prove card payment.
-- After January 7: get vendor fees and deadline for the Ladies Club vendor page.
-- Before the first paid ad posts: paid version of the posting script (on the board).
+- Yeti: place one real $80 order and refund it, to prove live payment
+- Fix the posting script wording before the first paid ad posts
+- Ladies Club vendor details after January 7
 
 **Notes for other environments:**
-- Branch mb-video-ads is uncommitted in the Mac worktree. Do not switch on the free ads flag to publish the $80 price.
+- Refund rule: full refund before production starts, none after. Buyers keep their video. Do not promise unlimited changes.
