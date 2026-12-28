@@ -1,14 +1,15 @@
-## Session: December 28, 2026 ET (payment test)
+## Session: 2026-12-28 ET (evening, part 2)
 **Environment:** Antigravity IDE
 **What was done:**
-- Tested the Manitou Beach $80 video order in a Stripe sandbox: 12 of 12 checks passed. Real cards are never used for testing
+- MB: free event promo card built on the owner's video approval page (not published)
+- Weekly Holly and Yeti video: plain winter look, plus a yearly looks calendar that makes pictures 21 days ahead for seasons, holidays and big events
+- First event look made (Tip-Up), waiting for Yeti's OK
 
 **What's live / deployed:**
-- No change. Manitou Beach main is still 6021266
+- Nothing new. Both video automations are off.
 
 **Next up:**
-- Yeti tries the TEST video on the reel desk, then the hourly Mac job, then the first 5 businesses
-- Small fix on the board: the menu bar cuts off one button on mid-size windows
+- Yeti: approve the Tip-Up pictures, OK the Wednesday restart (suggested Jan 13), OK the event promo page
 
 **Notes for other environments:**
-- Watch the first real $80 order closely. It is the first live proof
+- Details are on the Master Task Board
