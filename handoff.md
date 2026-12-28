@@ -1,18 +1,15 @@
-## Session: Dec 28 2026 ET
+## Session: Dec 28 2026 ET, later
 **Environment:** Antigravity IDE
 **What was done:**
-- Ladies Club 2027 festival update published to Manitou Beach (commit 54c14d0)
-- Checked the live club, sponsor and vendor pages on phone and desktop sizes
-- Confirmed the online sponsor list is empty: the club works on paper
-- Reply to the club redrafted around paper forms
+- Wrote the COS handoff for the Manitou Beach video ads ($80 offer and 3 free ads per listing)
+- Updated three existing board rows, added none
 
 **What's live / deployed:**
-- manitoubeachmichigan.com/ladies-club/sponsor, plus updated /ladies-club and /ladies-club/vendor
+- Nothing new
 
 **Next up:**
-- Yeti pastes the sponsor page link into the Gmail draft, reads it and sends it
-- Decide the ad price line before packets go out mid-February
-- Waiting on the club: T-shirts, vendor fees and deadline, who gets sign-up emails
+- COS puts the two suggested Sidekick tasks in front of Yeti
+- Build order: attorney wording, $80 page, tracker and approval step, then invite the first 5 businesses
 
 **Notes for other environments:**
-- Do not send test entries through the live sponsor form: it emails the club
+- Do not switch on VITE_AD_INTAKE_OPEN yet: it opens the whole free ads program
