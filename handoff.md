@@ -1,13 +1,17 @@
-## Session: Dec 28 2026 ET
+## Session: December 28, 2026 (afternoon, ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Joe Profit book: read the printer's file warning, found the likely cause, built corrected cover files, drafted the reply
+- Manitou Beach: built the $80 video ad section with card payment, plus updated Terms, Privacy and photo form wording. Tested on this Mac only.
+- Ladies Club: reply and packet are out, club has answered. Board rows updated.
 
 **What's live / deployed:**
-- Nothing
+- Ladies Club 2027 sponsor page (published earlier today). The $80 ad section is NOT live.
 
 **Next up:**
-- Yeti: put the two v2 covers in Dropbox and send the Gmail draft (details on the task board)
+- Yeti: OK to publish the $80 section, and decide the refund rule.
+- After publishing: one real order and refund to prove card payment.
+- After January 7: get vendor fees and deadline for the Ladies Club vendor page.
+- Before the first paid ad posts: paid version of the posting script (on the board).
 
 **Notes for other environments:**
-- Details are on the Master Task Board row, not here
+- Branch mb-video-ads is uncommitted in the Mac worktree. Do not switch on the free ads flag to publish the $80 price.
