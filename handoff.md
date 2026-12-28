@@ -1,14 +1,14 @@
-## Session: December 28, 2026 ET (correction)
+## Session: December 28, 2026 ET (payment test)
 **Environment:** Antigravity IDE
 **What was done:**
-- Corrected the payment test step for the Manitou Beach $80 video: never place a real card order and refund it, because Stripe's agreement prohibits it. Use a Stripe sandbox
+- Tested the Manitou Beach $80 video order in a Stripe sandbox: 12 of 12 checks passed. Real cards are never used for testing
 
 **What's live / deployed:**
 - No change. Manitou Beach main is still 6021266
 
 **Next up:**
-- Yeti tries the TEST video on the reel desk
-- Sandbox payment test, the hourly Mac job, then the first 5 businesses
+- Yeti tries the TEST video on the reel desk, then the hourly Mac job, then the first 5 businesses
+- Small fix on the board: the menu bar cuts off one button on mid-size windows
 
 **Notes for other environments:**
-- This replaces the "one real $80 order and refund" step in the earlier handoff today
+- Watch the first real $80 order closely. It is the first live proof
