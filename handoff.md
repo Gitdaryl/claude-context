@@ -1,13 +1,14 @@
-## Session: 2026-12-29 ET
+## Session: December 29, 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Lake Access: read the latest client email, checked it against our records, saved a reply as a Gmail draft (not sent)
+- Studied how the showpiece websites on thanor.ai are built, from its public preview videos only
+- Sorted them into five build types and wrote our own prompts for each (untested)
 
 **What's live / deployed:**
-- Nothing new
+- Nothing
 
 **Next up:**
-- Yeti reads and sends the draft, then prepares for the sit-down
+- Yeti picks one type to test-build
 
 **Notes for other environments:**
-- Details are on the Master Task Board row and in the private memory file on the Mac. Kept out of here on purpose.
+- Write-up is on the Mac: /Users/darylyoung/Projects/site-direction-recipes/thanor-teardown-and-recipes.md
