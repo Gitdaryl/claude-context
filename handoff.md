@@ -1,16 +1,13 @@
-## Session: December 29, 2026 ET
+## Session: Dec 29 2026 ET (late)
 **Environment:** Antigravity IDE
 **What was done:**
-- YetiGroove homepage: the Yeti now turns his head to follow the mouse while scroll winds the film
-- Built the Website idea menu: 8 working demos, 10 trades, 109 ideas, for client meetings
+- Owl's Nest yard: design proposal finished (9 page PDF plus a stand-alone ground plan). Replaces the earlier concepts.
 
 **What's live / deployed:**
-- New homepage hero on yetigroove.com (commit 78b52d1), checked live
-- Website idea menu is a private Claude page, only Yeti can open it
+- Nothing public. Files are on the Mac only.
 
 **Next up:**
-- Yeti looks through the idea menu and says what to add or change
-- Homepage: faint footer text and small reel labels need a contrast fix
+- Yeti reads the proposal and picks a look: Storybook, Modern lodge or Old abbey.
 
 **Notes for other environments:**
-- Idea menu source on the Mac: /Users/darylyoung/Projects/site-direction-recipes/template-menu
+- Private family project. Details are in the IDE memory, not here. Do not post or share anything from it.
