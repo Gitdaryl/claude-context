@@ -1,13 +1,15 @@
-## Session: 2026-12-29 ET (update)
+## Session: December 29, 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Lake Access: built a one-page sheet for an in-person client meeting (not sent)
+- Studied how the showpiece websites on thanor.ai are built, from its public preview videos only, and wrote our own prompts for five build types (untested)
+- Built a local test of the YetiGroove homepage hero: the Yeti's head follows the mouse while scrolling winds his film camera
 
 **What's live / deployed:**
-- Nothing new
+- Nothing. The live homepage is unchanged
 
 **Next up:**
-- Yeti sends the Gmail reply, fills in his numbers, prints two copies
+- Yeti looks at the local test and says yes or no to putting it on the homepage
 
 **Notes for other environments:**
-- Details are on the Master Task Board row and in the private memory file on the Mac.
+- On the Mac: /Users/darylyoung/Projects/yeti-head-follow-test/play.command
+- Write-up on the Mac: /Users/darylyoung/Projects/site-direction-recipes/thanor-teardown-and-recipes.md
