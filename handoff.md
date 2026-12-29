@@ -1,14 +1,15 @@
-## Session: Dec 28 2026 ET
+## Session: Dec 28 2026 ET (late evening)
 **Environment:** Antigravity IDE
 **What was done:**
-- OnPoint: reviewed reel performance, filled the Jan 14 to Feb 20 posting gap
-- OnPoint: built one new winter pilot reel, waiting on review (not scheduled)
+- Manitou Beach weekly Holly and Yeti video: Tip-Up look approved, Wednesday job and daily picture maker installed with a Jan 13 2027 start date
 
 **What's live / deployed:**
-- Local posting schedule updated; nothing pushed
+- Two Mac jobs, both idle until Jan 13. Nothing posts by itself.
 
 **Next up:**
-- Review the pilot reel before any more are made
+- Picture credit top-up before Feb 3 so the Tip-Up Yeti clip gets made
+- Watch and post the first weekly video, Wed Jan 13
+- Event offer on the owner approval page is built, waiting on an OK to publish
 
 **Notes for other environments:**
-- Real people and real job footage perform best for OnPoint
+- Details are in the weekly video template README on the Mac
