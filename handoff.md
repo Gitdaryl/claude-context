@@ -1,13 +1,13 @@
-## Session: Dec 29 2026 ET (late)
+## Session: Dec 29 2026 (late evening ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Owl's Nest yard: design proposal finished (9 page PDF plus ground plan). Yeti picked the Storybook look and asked for a fireplace at the vow spot; pictures, plan and text updated to match.
+- Owl's Nest yard design: vow spot changed from a low fireplace to a tall candlelit backdrop (no real fire). Three options drawn, one recommended, plan and booklet updated to 10 pages.
 
 **What's live / deployed:**
-- Nothing public. Files are on the Mac only.
+- Nothing public.
 
 **Next up:**
-- Price the first stage in Storybook stone.
+- Yeti picks a backdrop, then price stage one (dining court and stone path).
 
 **Notes for other environments:**
-- Private family project. Details are in the IDE memory, not here. Do not post or share anything from it.
+- Files are local on the Mac. The Drive folder still holds an older set.
