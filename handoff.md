@@ -1,13 +1,15 @@
-## Session: Dec 29 2026 (late evening ET)
+## Session: Dec 29 2026 ET (evening)
 **Environment:** Antigravity IDE
 **What was done:**
-- Owl's Nest yard design: vow spot changed from a low fireplace to a tall candlelit backdrop (no real fire). Three options drawn, one recommended, plan and booklet updated to 10 pages.
+- Ink Letter: found why letters between boards at the same address never arrived. Boards sharing a "home" value count as one household, so "Everyone" skips them.
+- Backed up the mailbox, gave one board its own household, and re-addressed the one missed letter.
 
 **What's live / deployed:**
-- Nothing public.
+- Settings change only, in the live mailbox. No app build or code change.
 
 **Next up:**
-- Yeti picks a backdrop, then price stage one (dining court and stone path).
+- Confirm the letter shows on Yeti's device.
+- If another board in the shared household gets its own device, split it the same way.
 
 **Notes for other environments:**
-- Files are local on the Mac. The Drive folder still holds an older set.
+- Details and undo file are in the Ink Letter memory note on the Mac.
