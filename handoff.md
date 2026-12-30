@@ -1,14 +1,13 @@
-## Session: Dec 29 2026 ET (night)
+## Session: Dec 29 2026 ET (late night)
 **Environment:** Antigravity IDE
 **What was done:**
-- Website idea menu: the "Try it on" kitchen is now a photo-real AI sample instead of a drawing. Walls, cabinets, counter and floor swap in any mix (144), tested in Chrome and Safari's engine.
-- Learned: Nano Banana 3 single-surface edits line up almost perfectly with the original. Its layer splitting returned one flat picture through the Higgsfield connector.
+- Website idea menu: Then and now is a photo-real empty room and the same room staged, with a slider that follows the finger.
 
 **What's live / deployed:**
-- Private idea menu updated (only Yeti can open it). yetigroove.com homepage from earlier today unchanged.
+- Private idea menu updated (only Yeti can open it).
 
 **Next up:**
-- Yeti looks through the idea menu and says which drawing to turn into a photo or video next.
+- Yeti looks through the idea menu and picks the next drawing to turn into a photo or video.
 
 **Notes for other environments:**
-- For photo swaps on websites: one master photo, one edit per surface, cut out by comparing. Recipe in ~/Projects/site-direction-recipes/kitchen-source/.
+- None.
