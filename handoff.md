@@ -1,14 +1,14 @@
-## Session: Dec 30 2026 (afternoon, second part)
+## Session: Dec 30 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Holly's site: built the MLS home search page on the Mac only, with refresh schedule, Terms and Privacy wording, and automatic tests. Tested with invented homes in Chrome and Safari's engine, phone to desktop widths.
+- Built a reusable photo picking page for client shoots (replaces sending a Dropbox folder)
+- Photo sorting workflow: Claude does a first pass, Yeti shortlists, client picks from quick previews, only the picks get graded
 
 **What's live / deployed:**
-- Nothing. Not committed, not pushed.
+- One private client page updated (details in Session Brain)
 
 **Next up:**
-- Yeti: send the permission email to the county association (Gmail draft). No listing data may be downloaded or shown before a written yes.
-- Then: Holly looks at the page and the new Terms and Privacy lines, and her broker looks at how the brokerage is shown.
+- See the Master Task Board, Today
 
 **Notes for other environments:**
-- The launch plan and preview pictures are on the Mac in the Holly client folder.
+- Client details are private: use Session Brain, not this file
