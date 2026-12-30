@@ -1,20 +1,14 @@
-## Session: Dec 30 2026 ET
+## Session: Dec 30 2026 (afternoon, second part)
 **Environment:** Antigravity IDE
 **What was done:**
-- Joe Profit private page: updated for his latest top-up, new intro video (v4), letter draft updated to match
-- Never Broken trailer 3B: updated from Dr. Joe's written answers; Continuity Record has a new Dec 29 section
-- Never Broken hardcover: revision submitted to Ingram, proof due about Jan 1 to 3
-- Holly's site: listings feed groundwork started on a local branch, launch plan written
+- Holly's site: built the MLS home search page on the Mac only, with refresh schedule, Terms and Privacy wording, and automatic tests. Tested with invented homes in Chrome and Safari's engine, phone to desktop widths.
 
 **What's live / deployed:**
-- Joe's private page (new video and wording)
+- Nothing. Not committed, not pushed.
 
 **Next up:**
-- Yeti: paste the link into Joe's letter draft and send it
-- Yeti: send the short thank-you draft to Joe, and the Holly paperwork draft
-- Yeti: five trailer decisions, listed at the top of the 3B draft
-- Look at the hardcover proof before anyone approves it
-- Build the listings search page on Holly's site
+- Yeti: send the permission email to the county association (Gmail draft). No listing data may be downloaded or shown before a written yes.
+- Then: Holly looks at the page and the new Terms and Privacy lines, and her broker looks at how the brokerage is shown.
 
 **Notes for other environments:**
-- Details are on the Master Task Board
+- The launch plan and preview pictures are on the Mac in the Holly client folder.
