@@ -1,13 +1,20 @@
-## Session: Dec 29 2026 ET (late night)
+## Session: Dec 30 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Website idea menu: Then and now is a photo-real empty room and the same room staged, with a slider that follows the finger.
+- Joe Profit private page: updated for his latest top-up, new intro video (v4), letter draft updated to match
+- Never Broken trailer 3B: updated from Dr. Joe's written answers; Continuity Record has a new Dec 29 section
+- Never Broken hardcover: revision submitted to Ingram, proof due about Jan 1 to 3
+- Holly's site: listings feed groundwork started on a local branch, launch plan written
 
 **What's live / deployed:**
-- Private idea menu updated (only Yeti can open it).
+- Joe's private page (new video and wording)
 
 **Next up:**
-- Yeti looks through the idea menu and picks the next drawing to turn into a photo or video.
+- Yeti: paste the link into Joe's letter draft and send it
+- Yeti: send the short thank-you draft to Joe, and the Holly paperwork draft
+- Yeti: five trailer decisions, listed at the top of the 3B draft
+- Look at the hardcover proof before anyone approves it
+- Build the listings search page on Holly's site
 
 **Notes for other environments:**
-- None.
+- Details are on the Master Task Board
