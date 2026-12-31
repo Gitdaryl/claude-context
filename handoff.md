@@ -1,14 +1,15 @@
-## Session: Dec 31, 2026 ET (Ink Letter)
+## Session: Dec 31 2026 (ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- Ink Letter app: sign-off box, letter preview page and more drawing colours built and tested
+- Picture book project: built a wide-format sample, a true-size print test, a decision video with a matching call checklist
+- Drafted one client email (not sent)
 
 **What's live / deployed:**
-- Nothing new live. Build 20261231-1850 is uploaded as a preview; live is still 20261228-0200
+- Nothing public
 
 **Next up:**
-- Yeti tries the preview, then says "live"
-- Follow-ups are on the Master Task Board
+- Yeti: watch the decision video, then make the author call
+- Yeti: read the Gmail draft and send or skip it
 
 **Notes for other environments:**
-- Do not promote the build without Yeti's word
+- Details are in the Notion Session Brain row for Dec 31
