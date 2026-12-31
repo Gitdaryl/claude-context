@@ -1,2 +1,1 @@
-
-Update: server token added. Pushing the listing branch would start the real download; wait for client and broker OK.
+Holly asked about which listing types to show (sent Dec 31); waiting on reply.
