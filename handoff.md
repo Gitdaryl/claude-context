@@ -1,15 +1,14 @@
-## Session: Dec 31 2026 (ET)
+## Session: Dec 31 2026 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Picture book project: built a wide-format sample, a true-size print test, a decision video with a matching call checklist
-- Drafted one client email (not sent)
+- Found the OnPoint print files (project folder on-point-jd, print/out)
+- Drafted a second door hanger for winter door knocking, plus a short door script in print/README.md
 
 **What's live / deployed:**
-- Nothing public
+- Nothing
 
 **Next up:**
-- Yeti: watch the decision video, then make the author call
-- Yeti: read the Gmail draft and send or skip it
+- Yeti reviews the draft; details are on the Master Task Board
 
 **Notes for other environments:**
-- Details are in the Notion Session Brain row for Dec 31
+- Print changes are local and not committed
