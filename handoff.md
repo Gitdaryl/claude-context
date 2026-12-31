@@ -1,15 +1,17 @@
-## Session: Dec 31 2026, 1:15 PM ET
+## Session: Dec 31 2026 (afternoon, ET)
 **Environment:** Antigravity IDE
 **What was done:**
-- On Point JD: AI Jay Happy New Year reel j18 posted on Yeti's "post it now, looks great". Greeting, a safety beat for a snowless winter, Jay introduces himself at the call-out. Posted by hand with the repo scripts; the 6 pm gingerbread row stays as scheduled.
+- On Point JD: AI Jay Happy New Year reel (j18, snowless version) built and posted by hand on Yeti's go. Facebook and YouTube live; Instagram kept rejecting the upload (Meta's passing ProcessingFailedError). Yeti ran the Instagram command himself in a terminal at ~2:45 pm; it failed the same way. A background loop retries at 45 min, 2 h and 3 h and logs the link if it lands.
+- OnPoint content board (claude.ai artifact) was three updates behind; every 2027 slot was resynced from schedule.json.
+- No-snow swap (Yeti's call): the five snow/ice reels on the posting schedule (Jan 2, 4, 7, 9, 19) were replaced with never-posted weather-free reels. The ice reels are held for the first real snow; list at the end of social/SCHEDULE.md. Backup schedule-before-no-snow-swap-2026-12-31.json. Schedule check passed.
 
 **What's live / deployed:**
-- Facebook reel 1269592019067258 and YouTube short sN8iJlH62is, both public, Dec 31 ~12:55 pm ET.
-- Instagram rejected the upload six times (Meta's passing "Request processing failed", seen before in November). Background retries at 30 and 90 minutes write the link into social/post-log.json (key 2026-12-31-newyear) if one succeeds.
+- Facebook reel https://www.facebook.com/reel/1269592019067258/ and YouTube https://youtube.com/shorts/sN8iJlH62is
+- schedule.json + SCHEDULE.md updated locally (the daily poster reads the local file; nothing to deploy).
 
 **Next up:**
-- If no Instagram link by evening: cd ~/Projects/on-point-jd && node tools/meta-post.mjs social/posts/jay-happy-new-year-no-snow.json ig
-- No-snow winter: Yeti decides before Jan 2 6 pm whether the Jan 2, 4, 7, 9 and 19 snow/ice reels run or get swapped for weather-free ones (board row filed).
+- Confirm the Instagram copy landed (post-log.json key 2026-12-31-newyear gets the link automatically). If it is still missing on Jan 1, post the file by hand in Meta Business Suite: social/video/jay/renders/onpoint-jay-j18-happy-new-year-no-snow.mp4 with the caption_ig from the post file.
+- When real snow arrives, swap the held ice reels back in (SCHEDULE.md table).
 
 **Notes for other environments:**
-- Board row for the reel stays In Progress until the Instagram link exists.
+- Jan 19 "Same dollar, less roof" is a 3D graphic, the weakest of the five picks; swap it if Yeti wants a face there.
