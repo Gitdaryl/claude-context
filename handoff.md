@@ -1,13 +1,14 @@
 ## Session: Dec 31, 2026 ET (later)
 **Environment:** Antigravity IDE
 **What was done:**
-- Ink Letter: drawing screen rebuilt as one row of buttons with drawers for colours, pens and shapes, so the page is mostly clear for drawing
+- Ink Letter: drawing screen rebuilt as one row of buttons with drawers for colours, pens and shapes; approved and made live
 
 **What's live / deployed:**
-- Nothing new live. Build 20261231-2000 is uploaded as a preview (it also holds the sign-off box, letter preview and extra colours)
+- Ink Letter build 20261231-2000: sign-off box, letter preview, more drawing colours, one-row drawing screen
 
 **Next up:**
-- Yeti tries the preview, then says "live"
+- Hear how it feels on the family's real tablets
+- Backlog on the board: more stamps, longer letters, replying to older letters, phone buttons over the sign-off
 
 **Notes for other environments:**
-- Build 20261231-2000 replaces 20261231-1850 as the one to make live
+- Rollback for Ink Letter is build 20261228-0200
