@@ -1,12 +1,11 @@
 
-## Session: 2026-12-30 ET
+## Session: 2026-12-30 (late)
 **Environment:** Antigravity IDE
 **What was done:**
-- Never Broken trailer 3C: script, storyboard, empty sets, 2:20 animatic with temp audio
-- Joe minutes letter checked and sent by Yeti
+- Built a photo touch-up test for one client shoot (AI pass blended back into the original file)
 **What's live / deployed:**
-- Nothing pushed; animatic is local
+- Nothing
 **Next up:**
-- Yeti's notes on the animatic by shot number; score in Suno
+- Yeti picks a strength, then the rest of the set
 **Notes for other environments:**
-- No animation of stills until Yeti says
+- Details are on the Master Task Board
