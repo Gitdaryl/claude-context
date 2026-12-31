@@ -1,16 +1,15 @@
-## Session: Dec 31 2026, 12:45 PM ET
+## Session: Dec 31 2026, 1:15 PM ET
 **Environment:** Antigravity IDE
 **What was done:**
-- On Point JD: no Happy New Year reel existed, so built one. AI Jay reel j18 "Happy New Year, no snow": greeting, one safety beat for a snowless winter (wet shingle as slick as ice, ladder foot sinks in soft ground, have somebody hold it), Jay introduces himself at the call-out. Same clone voice; the approved still edited to a snowless grey day. 32 s, AI-labelled, post file written.
-- A first snowy version was built and shelved the same hour after Yeti said there is no snow or ice this winter.
-- make_talk.py can now reuse an approved HeyGen look and take a per-reel motion prompt.
+- On Point JD: AI Jay Happy New Year reel j18 posted on Yeti's "post it now, looks great". Greeting, a safety beat for a snowless winter, Jay introduces himself at the call-out. Posted by hand with the repo scripts; the 6 pm gingerbread row stays as scheduled.
 
 **What's live / deployed:**
-- Nothing posted. Reel is in Previews, waiting on Yeti's eye.
+- Facebook reel 1269592019067258 and YouTube short sN8iJlH62is, both public, Dec 31 ~12:55 pm ET.
+- Instagram rejected the upload six times (Meta's passing "Request processing failed", seen before in November). Background retries at 30 and 90 minutes write the link into social/post-log.json (key 2026-12-31-newyear) if one succeeds.
 
 **Next up:**
-- Yeti watches the preview, then picks: post tonight (Dec 31, in place of the gingerbread repost) or Jan 1 (empty slot). Then add the row to social/schedule.json.
-- No-snow winter: the Jan 2, 4, 7, 9 and 19 snow/ice reels on the OnPoint schedule need Yeti's call (swap in weather-free reels or leave).
+- If no Instagram link by evening: cd ~/Projects/on-point-jd && node tools/meta-post.mjs social/posts/jay-happy-new-year-no-snow.json ig
+- No-snow winter: Yeti decides before Jan 2 6 pm whether the Jan 2, 4, 7, 9 and 19 snow/ice reels run or get swapped for weather-free ones (board row filed).
 
 **Notes for other environments:**
-- Scheduled AI Jay reels run Jan 2, Jan 5, Jan 19 at 6 pm ET. Jan 1 is open.
+- Board row for the reel stays In Progress until the Instagram link exists.
