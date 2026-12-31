@@ -1,14 +1,13 @@
-## Session: Dec 31 2026 ET
+## Session: Dec 31, 2026 ET (later)
 **Environment:** Antigravity IDE
 **What was done:**
-- Found the OnPoint print files (project folder on-point-jd, print/out)
-- Drafted a second door hanger for winter door knocking, plus a short door script in print/README.md
+- Ink Letter: drawing screen rebuilt as one row of buttons with drawers for colours, pens and shapes, so the page is mostly clear for drawing
 
 **What's live / deployed:**
-- Nothing
+- Nothing new live. Build 20261231-2000 is uploaded as a preview (it also holds the sign-off box, letter preview and extra colours)
 
 **Next up:**
-- Yeti reviews the draft; details are on the Master Task Board
+- Yeti tries the preview, then says "live"
 
 **Notes for other environments:**
-- Print changes are local and not committed
+- Build 20261231-2000 replaces 20261231-1850 as the one to make live
