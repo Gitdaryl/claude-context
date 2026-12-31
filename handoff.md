@@ -1,14 +1,14 @@
-## Session: Dec 31, 2026 ET (later)
+## Session: Dec 31 2026, 12:30 PM ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Ink Letter: drawing screen rebuilt as one row of buttons with drawers for colours, pens and shapes; approved and made live
+- On Point JD: no Happy New Year reel existed, so built one. AI Jay reel j18 "Happy New Year, the lights can wait": greeting, one safety beat (leave the Christmas lights up, the ladder is on ice), Jay introduces himself at the call-out ("I'm Jay Davis, your roofing specialist at On Point J D. Have a safe one."). Same approved HeyGen look and clone voice as the winter reels. 27.5 s, AI-labelled, post file written.
+- make_talk.py can now reuse an approved look and take a per-reel motion prompt.
 
 **What's live / deployed:**
-- Ink Letter build 20261231-2000: sign-off box, letter preview, more drawing colours, one-row drawing screen
+- Nothing posted. Reel is in Previews, waiting on Yeti's eye.
 
 **Next up:**
-- Hear how it feels on the family's real tablets
-- Backlog on the board: more stamps, longer letters, replying to older letters, phone buttons over the sign-off
+- Yeti watches the preview, then picks: post tonight (Dec 31, in place of the gingerbread repost) or Jan 1 (empty slot). Then add the row to social/schedule.json.
 
 **Notes for other environments:**
-- Rollback for Ink Letter is build 20261228-0200
+- Scheduled AI Jay reels run Dec 30, Jan 2, Jan 5, Jan 19 at 6 pm ET. Jan 1 is open.
