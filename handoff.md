@@ -1,15 +1,9 @@
 
-## Session: Dec 31 2026 ET (workshop)
+## Session: Jan 1 2027 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Shaped the local business hack workshop: framing, name options, invite draft, proof-of-teaching list (/Users/darylyoung/Clients/yeti-groove/files/workshop-2027/workshop-plan.md)
-- Board row filed (Backlog)
-
-**What's live / deployed:**
-- Nothing
-
+- Checked the Supabase security email: a general advisory. Read-only checks found no problem to fix.
+**What is live / deployed:**
+- Nothing changed or deployed.
 **Next up:**
-- Pick name, host and date
-
-**Notes for other environments:**
-- None
+- Yeti: account two-factor and dashboard security review (on the board).
