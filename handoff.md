@@ -1,11 +1,14 @@
 
-## Session: Jan 1 2027 ET
+## Session: 2027-01-01 ET (wooden boats film)
 **Environment:** Antigravity IDE
 **What was done:**
-- Never Broken trailer 3C: draft-day call written in as act 8, storyboard rebuilt
+- Cut a 3:20 Aug 14 wooden boats memory film to the chosen country cover track, colour graded, 4K and 1080p
+
 **What's live / deployed:**
-- Nothing pushed or deployed
+- Nothing published. Local files only.
+
 **Next up:**
-- Update the animatic for the new act 8
+- Yeti watches it and gives notes
+
 **Notes for other environments:**
-- None
+- Project is /Users/darylyoung/Projects/wooden-boats-aug14 on the Mac
