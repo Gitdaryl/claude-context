@@ -2,8 +2,10 @@
 ## Session: Jan 1 2027 ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Checked the Supabase security email: a general advisory. Read-only checks found no problem to fix.
-**What is live / deployed:**
-- Nothing changed or deployed.
+- Never Broken trailer 3C: draft-day call written in as act 8, storyboard rebuilt
+**What's live / deployed:**
+- Nothing pushed or deployed
 **Next up:**
-- Yeti: account two-factor and dashboard security review (on the board).
+- Update the animatic for the new act 8
+**Notes for other environments:**
+- None
