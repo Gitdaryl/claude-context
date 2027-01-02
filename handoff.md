@@ -1,11 +1,10 @@
 
-## Session: 2027-01-01 (night) ET
+## Session: Jan 1 2027 ET (later)
 **Environment:** Antigravity IDE
 **What was done:**
-- Connected to DaVinci Resolve and prepared an editable timeline build for the Wooden Boats film.
-
+- Never Broken trailer: chosen voice takes for the draft call put into the animatic (about 2:39)
+- Auditions made for the bowling alley counterman
 **What's live / deployed:**
-- Nothing pushed.
-
+- Private animatic updated on v2.video
 **Next up:**
-- Jan 2 after about 8:15, once the NAS is back on: run the timeline build and check it in Resolve.
+- Pick the counterman voice, then add his line at the bowling alley shot
