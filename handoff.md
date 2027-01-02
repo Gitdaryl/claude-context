@@ -1,8 +1,8 @@
-## Session: Jan 1 2027 ET (later)
+## Session: Jan 1 2027 ET (latest)
 **Environment:** Antigravity IDE
 **What was done:**
-- Never Broken trailer: draft call and bowling alley exchange voiced into the animatic (about 2:54)
+- Never Broken trailer: draft call and bowling alley drawn shot by shot and cut into the animatic (about 3:00)
 **What's live / deployed:**
 - Private animatic updated on v2.video
 **Next up:**
-- Watch the animatic and note trims; pictures still needed for the wife shots
+- Watch and note shot changes
