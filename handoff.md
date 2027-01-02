@@ -1,14 +1,14 @@
 
-## Session: 2027-01-01 ET (wooden boats film)
+## Session: Jan 1 2027 ET (tattoo concepts)
 **Environment:** Antigravity IDE
 **What was done:**
-- Cut a 3:20 Aug 14 wooden boats memory film to the chosen country cover track, colour graded, 4K and 1080p
+- 3 matching mother/son tattoo concepts (water scorpion, fire bow, mirrored moon phases)
 
 **What's live / deployed:**
-- Nothing published. Local files only.
+- nothing
 
 **Next up:**
-- Yeti watches it and gives notes
+- Pick a direction, then final art + stencil
 
 **Notes for other environments:**
-- Project is /Users/darylyoung/Projects/wooden-boats-aug14 on the Mac
+- Files in Projects/mother-son-tattoo on the Mac
