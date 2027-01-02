@@ -1,10 +1,10 @@
-## Session: Jan 2, 2027 ET
+## Session: Jan 2, 2027 ET (later)
 **Environment:** Antigravity IDE
 **What was done:**
-- Never Broken animatic v16 (all drawings, consistent characters, cafeteria reorder) to v19 (funeral: team fills the church, gospel lift)
+- Never Broken animatic v20: wind-like noise removed, hospital shot redrawn, sound check page built
 **What's live / deployed:**
-- Private v2.video project never-broken-3c-animatic at v19
+- Private v2.video project never-broken-3c-animatic at v20
 **Next up:**
-- Yeti reviews v19, then shows Joe and his son for notes
+- Yeti marks music, effects and voice cues on the sound check page
 **Notes for other environments:**
-- Animatic is 3:47, private review copy
+- Visuals near final; now on sound
