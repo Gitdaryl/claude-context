@@ -1,7 +1,11 @@
 
-## Session: Jan 1 2027 ET (tattoo true moons sent)
+## Session: 2027-01-01 (night) ET
 **Environment:** Antigravity IDE
 **What was done:**
-- Moons redone to the real birth-date phases; 3 new PNGs (*-true*.png) emailed as a reply in the same thread
+- Connected to DaVinci Resolve and prepared an editable timeline build for the Wooden Boats film.
+
+**What's live / deployed:**
+- Nothing pushed.
+
 **Next up:**
-- Their feedback, then artist sheet and stencil; clean up soft halo on blue version
+- Jan 2 after about 8:15, once the NAS is back on: run the timeline build and check it in Resolve.
