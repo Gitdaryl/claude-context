@@ -1,7 +1,7 @@
 
-## Session: Jan 1 2027 ET (tattoo round 2)
+## Session: Jan 1 2027 ET (tattoo, Leonardo style)
 **Environment:** Antigravity IDE
 **What was done:**
-- 3 tattoo concepts redone on skin tone, no white ink; bow added to fine-line version
+- Black/grey round, then Leonardo hatched pair (E-leonardo-pair-skin) in Projects/mother-son-tattoo
 **Next up:**
-- Pick a direction; stencil
+- Their verdict; birth dates for exact phases; artist stencil
