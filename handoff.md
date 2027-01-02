@@ -1,14 +1,7 @@
 
-## Session: Jan 1 2027 ET (tattoo concepts)
+## Session: Jan 1 2027 ET (tattoo round 2)
 **Environment:** Antigravity IDE
 **What was done:**
-- 3 matching mother/son tattoo concepts (water scorpion, fire bow, mirrored moon phases)
-
-**What's live / deployed:**
-- nothing
-
+- 3 tattoo concepts redone on skin tone, no white ink; bow added to fine-line version
 **Next up:**
-- Pick a direction, then final art + stencil
-
-**Notes for other environments:**
-- Files in Projects/mother-son-tattoo on the Mac
+- Pick a direction; stencil
