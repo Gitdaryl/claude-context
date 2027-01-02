@@ -1,7 +1,7 @@
 
-## Session: Jan 1 2027 ET (tattoo sent)
+## Session: Jan 1 2027 ET (tattoo true moons sent)
 **Environment:** Antigravity IDE
 **What was done:**
-- PNGs of the picked designs made and emailed to the mother
+- Moons redone to the real birth-date phases; 3 new PNGs (*-true*.png) emailed as a reply in the same thread
 **Next up:**
-- Her feedback, both birth dates, then artist sheet and stencil
+- Their feedback, then artist sheet and stencil; clean up soft halo on blue version
